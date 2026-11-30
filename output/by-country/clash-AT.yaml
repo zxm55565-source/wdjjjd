@@ -14,10 +14,46 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇹 AT 02 - zxmzy
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 03 - zxmzy
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 04 - zxmzy
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 05 - zxmzy
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 06 - zxmzy
   type: vless
-  server: ancient-haze-d203.vpnetwork3567.workers.dev
+  server: 104.21.44.113
   port: 443
   uuid: 963A4918-A630-29DA-A873-093CDF8AD784
   udp: true
@@ -29,14 +65,78 @@ proxies:
     path: /
     headers:
       Host: ancient-haze-d203.vpnetwork3567.workers.dev
-- name: 🇦🇹 AT 03 - zxmzy
+- name: 🇦🇹 AT 07 - zxmzy
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 08 - zxmzy
+  type: vless
+  server: 194.163.138.137
+  port: 443
+  uuid: 179b1898-1662-4085-907c-8717de536f2b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xray-vless-179b-farham4377.xhostd.app
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: xray-vless-179b-farham4377.xhostd.app
+- name: 🇦🇹 AT 09 - zxmzy
+  type: vless
+  server: 159.195.201.188
+  port: 443
+  uuid: 179b1898-1662-4085-907c-8717de536f2b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xray-vless-179b-farham4377.xhostd.app
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: xray-vless-179b-farham4377.xhostd.app
+- name: 🇦🇹 AT 10 - zxmzy
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 11 - zxmzy
+  type: vless
+  server: 152.53.173.152
+  port: 443
+  uuid: 179b1898-1662-4085-907c-8717de536f2b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xray-vless-179b-farham4377.xhostd.app
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: xray-vless-179b-farham4377.xhostd.app
+- name: 🇦🇹 AT 12 - zxmzy
   type: ss
   server: 152.53.1.57
   port: 8388
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
   udp: true
-- name: 🇦🇹 AT 04 - zxmzy
+- name: 🇦🇹 AT 13 - zxmzy
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -47,31 +147,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇦🇹 AT 05 - zxmzy
-  type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 06 - zxmzy
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 07 - zxmzy
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -84,6 +159,12 @@ proxy-groups:
   - 🇦🇹 AT 05 - zxmzy
   - 🇦🇹 AT 06 - zxmzy
   - 🇦🇹 AT 07 - zxmzy
+  - 🇦🇹 AT 08 - zxmzy
+  - 🇦🇹 AT 09 - zxmzy
+  - 🇦🇹 AT 10 - zxmzy
+  - 🇦🇹 AT 11 - zxmzy
+  - 🇦🇹 AT 12 - zxmzy
+  - 🇦🇹 AT 13 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -96,5 +177,11 @@ proxy-groups:
   - 🇦🇹 AT 05 - zxmzy
   - 🇦🇹 AT 06 - zxmzy
   - 🇦🇹 AT 07 - zxmzy
+  - 🇦🇹 AT 08 - zxmzy
+  - 🇦🇹 AT 09 - zxmzy
+  - 🇦🇹 AT 10 - zxmzy
+  - 🇦🇹 AT 11 - zxmzy
+  - 🇦🇹 AT 12 - zxmzy
+  - 🇦🇹 AT 13 - zxmzy
 rules:
 - MATCH,PROXIES

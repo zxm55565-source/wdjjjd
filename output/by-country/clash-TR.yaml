@@ -5,23 +5,74 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - zxmzy
-  type: ss
-  server: 107.181.155.27
-  port: 2089
-  cipher: chacha20-ietf-poly1305
-  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: be0cf7bc-496f-4032-fc2a-112c8c94ce8b
   udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: 🇹🇷 土耳其 (Turkey) 02 - zxmzy
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: a5e9a091-262a-48e6-0bc7-977622c228e9
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: 🇹🇷 土耳其 (Turkey) 03 - zxmzy
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 2ed3bdc1-1637-4cb7-3df9-7e7a0ccfec78
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
+- name: 🇹🇷 土耳其 (Turkey) 04 - zxmzy
+  type: vless
+  server: game.celvixo.ir
+  port: 2087
+  uuid: 013c52a7-b703-422f-dd0d-f9abe4ebebb9
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cp.xelzano.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 02 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 03 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 04 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 02 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 03 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 04 - zxmzy
 rules:
 - MATCH,PROXIES
