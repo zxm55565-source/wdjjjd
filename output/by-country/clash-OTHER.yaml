@@ -6,75 +6,18 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - zxmzy
   type: vless
-  server: 104.18.32.47
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  server: 104.18.33.45
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /
     headers:
-      Host: sinavm2.soft10.ir
+      Host: free.nadun.store
 - name: 🌐 其他地区 (Other) 02 - zxmzy
-  type: vless
-  server: 104.21.219.160
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - zxmzy
-  type: vless
-  server: 104.16.10.72
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 04 - zxmzy
-  type: vless
-  server: 104.16.10.104
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 05 - zxmzy
-  type: vless
-  server: 104.18.153.10
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 06 - zxmzy
   type: vless
   server: 172.64.190.13
   port: 443
@@ -88,20 +31,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 07 - zxmzy
-  type: vless
-  server: 172.64.155.209
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sinavm2.soft10.ir
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,11 +38,6 @@ proxy-groups:
   - AUTO
   - 🌐 其他地区 (Other) 01 - zxmzy
   - 🌐 其他地区 (Other) 02 - zxmzy
-  - 🌐 其他地区 (Other) 03 - zxmzy
-  - 🌐 其他地区 (Other) 04 - zxmzy
-  - 🌐 其他地区 (Other) 05 - zxmzy
-  - 🌐 其他地区 (Other) 06 - zxmzy
-  - 🌐 其他地区 (Other) 07 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -121,10 +45,5 @@ proxy-groups:
   proxies:
   - 🌐 其他地区 (Other) 01 - zxmzy
   - 🌐 其他地区 (Other) 02 - zxmzy
-  - 🌐 其他地区 (Other) 03 - zxmzy
-  - 🌐 其他地区 (Other) 04 - zxmzy
-  - 🌐 其他地区 (Other) 05 - zxmzy
-  - 🌐 其他地区 (Other) 06 - zxmzy
-  - 🌐 其他地区 (Other) 07 - zxmzy
 rules:
 - MATCH,PROXIES
