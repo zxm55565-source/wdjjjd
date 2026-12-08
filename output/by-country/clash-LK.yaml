@@ -4,9 +4,9 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🌐 其他地区 (Other) 01 - zxmzy
+- name: 🇱🇰 LK 01 - zxmzy
   type: vless
-  server: 8.6.112.86
+  server: 185.193.30.94
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -17,9 +17,9 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 02 - zxmzy
+- name: 🇱🇰 LK 02 - zxmzy
   type: vless
-  server: 188.114.96.6
+  server: 188.114.98.0
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -30,37 +30,48 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 03 - zxmzy
+- name: 🇱🇰 LK 03 - zxmzy
   type: vless
-  server: 104.21.52.198
-  port: 443
-  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
+  server: 8.6.112.4
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: gemini.mrparazit.dev
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: gemini.mrparazit.dev
-- name: 🌐 其他地区 (Other) 04 - zxmzy
+      Host: free.nadun.store
+- name: 🇱🇰 LK 04 - zxmzy
   type: vless
-  server: 172.67.203.93
-  port: 443
-  uuid: b52e2f3f-b073-4d1d-bdd5-aa4efcc4297e
+  server: 172.64.146.66
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: gemini.mrparazit.dev
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: gemini.mrparazit.dev
-- name: 🌐 其他地区 (Other) 05 - zxmzy
+      Host: free.nadun.store
+- name: 🇱🇰 LK 05 - zxmzy
   type: vless
-  server: 104.16.149.244
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🇱🇰 LK 06 - zxmzy
+  type: vless
+  server: 104.26.13.54
   port: 8080
   uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
@@ -76,20 +87,22 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🌐 其他地区 (Other) 01 - zxmzy
-  - 🌐 其他地区 (Other) 02 - zxmzy
-  - 🌐 其他地区 (Other) 03 - zxmzy
-  - 🌐 其他地区 (Other) 04 - zxmzy
-  - 🌐 其他地区 (Other) 05 - zxmzy
+  - 🇱🇰 LK 01 - zxmzy
+  - 🇱🇰 LK 02 - zxmzy
+  - 🇱🇰 LK 03 - zxmzy
+  - 🇱🇰 LK 04 - zxmzy
+  - 🇱🇰 LK 05 - zxmzy
+  - 🇱🇰 LK 06 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🌐 其他地区 (Other) 01 - zxmzy
-  - 🌐 其他地区 (Other) 02 - zxmzy
-  - 🌐 其他地区 (Other) 03 - zxmzy
-  - 🌐 其他地区 (Other) 04 - zxmzy
-  - 🌐 其他地区 (Other) 05 - zxmzy
+  - 🇱🇰 LK 01 - zxmzy
+  - 🇱🇰 LK 02 - zxmzy
+  - 🇱🇰 LK 03 - zxmzy
+  - 🇱🇰 LK 04 - zxmzy
+  - 🇱🇰 LK 05 - zxmzy
+  - 🇱🇰 LK 06 - zxmzy
 rules:
 - MATCH,PROXIES
