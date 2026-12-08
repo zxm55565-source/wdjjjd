@@ -32,6 +32,60 @@ proxies:
     path: /
     headers:
       Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 03 - zxmzy
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 04 - zxmzy
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 05 - zxmzy
+  type: vless
+  server: 5.23.53.44
+  port: 443
+  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: baza221.wba-pn.ru
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 5.23.53.44
+- name: 🇷🇺 俄罗斯 (Russia) 06 - zxmzy
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +93,10 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - zxmzy
   - 🇷🇺 俄罗斯 (Russia) 02 - zxmzy
+  - 🇷🇺 俄罗斯 (Russia) 03 - zxmzy
+  - 🇷🇺 俄罗斯 (Russia) 04 - zxmzy
+  - 🇷🇺 俄罗斯 (Russia) 05 - zxmzy
+  - 🇷🇺 俄罗斯 (Russia) 06 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -46,5 +104,9 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - zxmzy
   - 🇷🇺 俄罗斯 (Russia) 02 - zxmzy
+  - 🇷🇺 俄罗斯 (Russia) 03 - zxmzy
+  - 🇷🇺 俄罗斯 (Russia) 04 - zxmzy
+  - 🇷🇺 俄罗斯 (Russia) 05 - zxmzy
+  - 🇷🇺 俄罗斯 (Russia) 06 - zxmzy
 rules:
 - MATCH,PROXIES
