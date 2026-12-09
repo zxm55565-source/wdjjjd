@@ -17,10 +17,10 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 02 - zxmzy
   type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇦🇹 AT 03 - zxmzy
   type: vmess
@@ -34,6 +34,13 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 04 - zxmzy
+  type: ss
+  server: leviko-at4270.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇹 AT 05 - zxmzy
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -44,13 +51,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇦🇹 AT 05 - zxmzy
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇦🇹 AT 06 - zxmzy
   type: vmess
   server: 154.47.19.225
@@ -83,15 +83,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇹 AT 09 - zxmzy
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 10 - zxmzy
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -102,6 +95,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇦🇹 AT 10 - zxmzy
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇦🇹 AT 11 - zxmzy
   type: vmess
   server: 154.47.19.225
@@ -114,6 +118,46 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 12 - zxmzy
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+- name: 🇦🇹 AT 13 - zxmzy
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 14 - zxmzy
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 15 - zxmzy
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 16 - zxmzy
   type: vmess
   server: 154.47.19.225
   port: 1270
@@ -141,6 +185,10 @@ proxy-groups:
   - 🇦🇹 AT 10 - zxmzy
   - 🇦🇹 AT 11 - zxmzy
   - 🇦🇹 AT 12 - zxmzy
+  - 🇦🇹 AT 13 - zxmzy
+  - 🇦🇹 AT 14 - zxmzy
+  - 🇦🇹 AT 15 - zxmzy
+  - 🇦🇹 AT 16 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -158,5 +206,9 @@ proxy-groups:
   - 🇦🇹 AT 10 - zxmzy
   - 🇦🇹 AT 11 - zxmzy
   - 🇦🇹 AT 12 - zxmzy
+  - 🇦🇹 AT 13 - zxmzy
+  - 🇦🇹 AT 14 - zxmzy
+  - 🇦🇹 AT 15 - zxmzy
+  - 🇦🇹 AT 16 - zxmzy
 rules:
 - MATCH,PROXIES
