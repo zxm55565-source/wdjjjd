@@ -11,17 +11,42 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
   udp: true
+- name: 🇹🇷 土耳其 (Turkey) 02 - zxmzy
+  type: vless
+  server: 45.141.148.251
+  port: 2087
+  uuid: a12875f4-5f79-463c-8f16-6b4099ccb24c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.141.148.251
+  network: ws
+  ws-opts:
+    path: /yt-28aa510a
+    headers:
+      Host: 45.141.148.251
+- name: 🇹🇷 土耳其 (Turkey) 03 - zxmzy
+  type: ss
+  server: 107.161.174.215
+  port: 2089
+  cipher: chacha20-ietf-poly1305
+  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 02 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 03 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 02 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 03 - zxmzy
 rules:
 - MATCH,PROXIES

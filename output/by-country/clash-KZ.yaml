@@ -4,27 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇾 CY 01 - zxmzy
+- name: 🇰🇿 KZ 01 - zxmzy
   type: vmess
-  server: 2.56.124.160
-  port: 660
-  uuid: 2bd24a45-f845-4ff5-a3a4-4c3e65edb937
+  server: 38.107.234.57
+  port: 80
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇾 CY 01 - zxmzy
+  - 🇰🇿 KZ 01 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇾 CY 01 - zxmzy
+  - 🇰🇿 KZ 01 - zxmzy
 rules:
 - MATCH,PROXIES
