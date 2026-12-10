@@ -73,6 +73,32 @@ proxies:
   type: vless
   server: aisplay.ais.co.th
   port: 80
+  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /atm
+    headers:
+      Host: d3saayob5cvi7l.cloudfront.net
+- name: 🇹🇭 TH 07 - zxmzy
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 TH 08 - zxmzy
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
   uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   udp: true
   tls: false
@@ -93,6 +119,8 @@ proxy-groups:
   - 🇹🇭 TH 04 - zxmzy
   - 🇹🇭 TH 05 - zxmzy
   - 🇹🇭 TH 06 - zxmzy
+  - 🇹🇭 TH 07 - zxmzy
+  - 🇹🇭 TH 08 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -104,5 +132,7 @@ proxy-groups:
   - 🇹🇭 TH 04 - zxmzy
   - 🇹🇭 TH 05 - zxmzy
   - 🇹🇭 TH 06 - zxmzy
+  - 🇹🇭 TH 07 - zxmzy
+  - 🇹🇭 TH 08 - zxmzy
 rules:
 - MATCH,PROXIES
