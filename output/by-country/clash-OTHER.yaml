@@ -6,21 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - zxmzy
   type: vless
-  server: 104.26.14.111
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 02 - zxmzy
-  type: vless
-  server: 162.159.254.3
+  server: 104.21.70.228
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -29,68 +15,10 @@ proxies:
   servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 03 - zxmzy
-  type: vless
-  server: 172.64.150.13
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 04 - zxmzy
-  type: vless
-  server: 104.24.9.103
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 05 - zxmzy
-  type: vless
-  server: 104.17.145.43
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 06 - zxmzy
-  type: vmess
-  server: 104.26.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 07 - zxmzy
+- name: 🌐 其他地区 (Other) 02 - zxmzy
   type: vless
   server: 104.17.3.81
   port: 2083
@@ -104,25 +32,9 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 08 - zxmzy
-  type: vmess
-  server: 104.18.0.1
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 09 - zxmzy
+- name: 🌐 其他地区 (Other) 03 - zxmzy
   type: vless
-  server: 172.64.150.13
+  server: 104.26.14.111
   port: 2083
   uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
@@ -131,10 +43,24 @@ proxies:
   servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: /
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
     headers:
       Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 10 - zxmzy
+- name: 🌐 其他地区 (Other) 04 - zxmzy
+  type: vless
+  server: 172.64.150.205
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 05 - zxmzy
   type: vless
   server: 104.17.145.145
   port: 2083
@@ -148,36 +74,7 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 11 - zxmzy
-  type: vmess
-  server: districts-tunes-advocate-recognition.trycloudflare.com
-  port: 443
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: districts-tunes-advocate-recognition.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-    headers:
-      Host: districts-tunes-advocate-recognition.trycloudflare.com
-- name: 🌐 其他地区 (Other) 12 - zxmzy
-  type: vless
-  server: 104.18.30.133
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🌐 其他地区 (Other) 13 - zxmzy
+- name: 🌐 其他地区 (Other) 06 - zxmzy
   type: vless
   server: 172.64.150.13
   port: 2083
@@ -191,19 +88,48 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🌐 其他地区 (Other) 14 - zxmzy
+- name: 🌐 其他地区 (Other) 07 - zxmzy
   type: vless
-  server: 104.18.0.1
-  port: 2052
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  server: 104.16.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /tyxyws
     headers:
-      Host: eu02.123450908.xyz
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 08 - zxmzy
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 09 - zxmzy
+  type: vless
+  server: 172.67.74.177
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
@@ -218,11 +144,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 07 - zxmzy
   - 🌐 其他地区 (Other) 08 - zxmzy
   - 🌐 其他地区 (Other) 09 - zxmzy
-  - 🌐 其他地区 (Other) 10 - zxmzy
-  - 🌐 其他地区 (Other) 11 - zxmzy
-  - 🌐 其他地区 (Other) 12 - zxmzy
-  - 🌐 其他地区 (Other) 13 - zxmzy
-  - 🌐 其他地区 (Other) 14 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -237,10 +158,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 07 - zxmzy
   - 🌐 其他地区 (Other) 08 - zxmzy
   - 🌐 其他地区 (Other) 09 - zxmzy
-  - 🌐 其他地区 (Other) 10 - zxmzy
-  - 🌐 其他地区 (Other) 11 - zxmzy
-  - 🌐 其他地区 (Other) 12 - zxmzy
-  - 🌐 其他地区 (Other) 13 - zxmzy
-  - 🌐 其他地区 (Other) 14 - zxmzy
 rules:
 - MATCH,PROXIES
