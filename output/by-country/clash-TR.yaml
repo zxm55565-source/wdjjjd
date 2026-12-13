@@ -15,12 +15,35 @@ proxies:
   tls: false
   skip-cert-verify: true
 - name: 🇹🇷 土耳其 (Turkey) 02 - zxmzy
-  type: ss
-  server: 206.1.96.242
-  port: 4050
-  cipher: chacha20-ietf-poly1305
-  password: -f7a0Ot25UHgeN1BRFSrgsvDKkwJXYC8
+  type: vmess
+  server: shieldheart.safezone.cv
+  port: 7030
+  uuid: Telegram_MojiVPN
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 03 - zxmzy
+  type: vmess
+  server: shieldheart.safezone.cv
+  port: 7030
+  uuid: Telegram_MojiVPN
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 04 - zxmzy
+  type: vmess
+  server: 155.103.70.195
+  port: 26779
+  uuid: 82648b5b-b01f-4bee-b9dd-260144fe6be4
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -28,6 +51,8 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - zxmzy
   - 🇹🇷 土耳其 (Turkey) 02 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 03 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 04 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -35,5 +60,7 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - zxmzy
   - 🇹🇷 土耳其 (Turkey) 02 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 03 - zxmzy
+  - 🇹🇷 土耳其 (Turkey) 04 - zxmzy
 rules:
 - MATCH,PROXIES
