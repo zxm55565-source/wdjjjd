@@ -6,25 +6,27 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - zxmzy
   type: vless
-  server: 164.5.225.125
-  port: 443
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: chrome
 - name: 🇫🇮 FI 02 - zxmzy
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
   udp: true
-  tls: true
+- name: 🇫🇮 FI 03 - zxmzy
+  type: vless
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
+  udp: true
+  tls: false
   skip-cert-verify: true
-  servername: hy.cksurge.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,6 +34,7 @@ proxy-groups:
   - AUTO
   - 🇫🇮 FI 01 - zxmzy
   - 🇫🇮 FI 02 - zxmzy
+  - 🇫🇮 FI 03 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -39,5 +42,6 @@ proxy-groups:
   proxies:
   - 🇫🇮 FI 01 - zxmzy
   - 🇫🇮 FI 02 - zxmzy
+  - 🇫🇮 FI 03 - zxmzy
 rules:
 - MATCH,PROXIES

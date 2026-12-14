@@ -6,6 +6,15 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 - zxmzy
   type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 02 - zxmzy
+  type: vless
   server: 144.31.171.12
   port: 443
   uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
@@ -13,20 +22,11 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 02 - zxmzy
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - zxmzy
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.12
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   udp: true
   tls: true
   skip-cert-verify: true
@@ -42,15 +42,6 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 05 - zxmzy
   type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 06 - zxmzy
-  type: vless
   server: 144.31.171.1
   port: 443
   uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
@@ -58,7 +49,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 07 - zxmzy
+- name: 🇵🇱 PL 06 - zxmzy
   type: vless
   server: 144.31.171.12
   port: 443
@@ -67,11 +58,11 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 08 - zxmzy
+- name: 🇵🇱 PL 07 - zxmzy
   type: vless
-  server: 144.31.171.12
+  server: 144.31.171.20
   port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
@@ -88,7 +79,6 @@ proxy-groups:
   - 🇵🇱 PL 05 - zxmzy
   - 🇵🇱 PL 06 - zxmzy
   - 🇵🇱 PL 07 - zxmzy
-  - 🇵🇱 PL 08 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -101,6 +91,5 @@ proxy-groups:
   - 🇵🇱 PL 05 - zxmzy
   - 🇵🇱 PL 06 - zxmzy
   - 🇵🇱 PL 07 - zxmzy
-  - 🇵🇱 PL 08 - zxmzy
 rules:
 - MATCH,PROXIES
