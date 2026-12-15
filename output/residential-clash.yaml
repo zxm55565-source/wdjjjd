@@ -13,26 +13,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇰🇷 韩国 (South Korea) 02 (家宽) - zxmzy
-  type: ss
-  server: 115.161.136.145
-  port: 10099
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - zxmzy
+  type: vless
+  server: 210.0.244.253
+  port: 443
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
   udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+  servername: cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - zxmzy
-  - 🇰🇷 韩国 (South Korea) 02 (家宽) - zxmzy
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - zxmzy
-  - 🇰🇷 韩国 (South Korea) 02 (家宽) - zxmzy
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - zxmzy
 rules:
 - MATCH,PROXIES
