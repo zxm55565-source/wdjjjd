@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇯 TJ 01 - zxmzy",
+        "🇹🇯 TJ 02 - zxmzy",
+        "🇹🇯 TJ 03 - zxmzy",
+        "🇹🇯 TJ 04 - zxmzy",
+        "🇹🇯 TJ 05 - zxmzy"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇯 TJ 01 - zxmzy",
+        "🇹🇯 TJ 02 - zxmzy",
+        "🇹🇯 TJ 03 - zxmzy",
+        "🇹🇯 TJ 04 - zxmzy",
+        "🇹🇯 TJ 05 - zxmzy"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
