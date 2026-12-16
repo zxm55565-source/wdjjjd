@@ -6,16 +6,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - zxmzy",
-        "🇧🇩 BD 02 - zxmzy"
+        "🇨🇴 CO 01 - zxmzy",
+        "🇨🇴 CO 02 - zxmzy",
+        "🇨🇴 CO 03 - zxmzy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - zxmzy",
-        "🇧🇩 BD 02 - zxmzy"
+        "🇨🇴 CO 01 - zxmzy",
+        "🇨🇴 CO 02 - zxmzy",
+        "🇨🇴 CO 03 - zxmzy"
       ],
       "url": "https://www.google.com/generate_204"
     },

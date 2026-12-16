@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇧🇪 BE 01 - zxmzy
   type: vmess
-  server: 82.152.192.21
-  port: 11371
+  server: 188.191.111.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,18 +17,18 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 02 - zxmzy
   type: vmess
-  server: 195.86.42.144
-  port: 1270
+  server: 82.152.192.64
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.152.192.64
 - name: 🇧🇪 BE 03 - zxmzy
   type: vmess
-  server: 82.152.192.110
+  server: 195.86.42.144
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,8 +39,8 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 04 - zxmzy
   type: vmess
-  server: 82.152.192.64
-  port: 11371
+  server: 195.86.42.144
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -49,39 +49,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇪 BE 05 - zxmzy
-  type: vmess
-  server: 82.152.192.110
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 06 - zxmzy
-  type: vmess
-  server: 195.86.42.144
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇪 BE 07 - zxmzy
-  type: vmess
-  server: 195.86.42.144
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 195.86.42.144
-- name: 🇧🇪 BE 08 - zxmzy
   type: vmess
   server: 82.152.192.21
   port: 11371
@@ -92,9 +59,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇪 BE 09 - zxmzy
+- name: 🇧🇪 BE 06 - zxmzy
   type: vmess
-  server: 195.86.42.144
+  server: 82.152.192.183
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 07 - zxmzy
+  type: vmess
+  server: 82.152.192.110
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -102,10 +80,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 195.86.42.144
-- name: 🇧🇪 BE 10 - zxmzy
+  servername: ''
+- name: 🇧🇪 BE 08 - zxmzy
+  type: vmess
+  server: 82.152.192.183
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 09 - zxmzy
   type: vmess
   server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 10 - zxmzy
+  type: vmess
+  server: 82.152.192.38
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -116,8 +116,8 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 11 - zxmzy
   type: vmess
-  server: 188.191.111.8
-  port: 1270
+  server: 82.152.192.64
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -127,8 +127,8 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 12 - zxmzy
   type: vmess
-  server: 82.152.192.118
-  port: 1270
+  server: 82.152.192.183
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -138,8 +138,8 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 13 - zxmzy
   type: vmess
-  server: 82.152.192.64
-  port: 11371
+  server: 82.152.192.38
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -160,6 +160,83 @@ proxies:
   servername: ''
 - name: 🇧🇪 BE 15 - zxmzy
   type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇪 BE 16 - zxmzy
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 17 - zxmzy
+  type: vmess
+  server: 82.152.192.161
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 18 - zxmzy
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.152.192.118
+- name: 🇧🇪 BE 19 - zxmzy
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 20 - zxmzy
+  type: vmess
+  server: 82.152.192.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 21 - zxmzy
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 22 - zxmzy
+  type: vmess
   server: 188.191.111.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -169,6 +246,46 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇪 BE 23 - zxmzy
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 24 - zxmzy
+  type: vmess
+  server: 82.152.192.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 25 - zxmzy
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 26 - zxmzy
+  type: ss
+  server: 82.152.192.250
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -189,6 +306,17 @@ proxy-groups:
   - 🇧🇪 BE 13 - zxmzy
   - 🇧🇪 BE 14 - zxmzy
   - 🇧🇪 BE 15 - zxmzy
+  - 🇧🇪 BE 16 - zxmzy
+  - 🇧🇪 BE 17 - zxmzy
+  - 🇧🇪 BE 18 - zxmzy
+  - 🇧🇪 BE 19 - zxmzy
+  - 🇧🇪 BE 20 - zxmzy
+  - 🇧🇪 BE 21 - zxmzy
+  - 🇧🇪 BE 22 - zxmzy
+  - 🇧🇪 BE 23 - zxmzy
+  - 🇧🇪 BE 24 - zxmzy
+  - 🇧🇪 BE 25 - zxmzy
+  - 🇧🇪 BE 26 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -209,5 +337,16 @@ proxy-groups:
   - 🇧🇪 BE 13 - zxmzy
   - 🇧🇪 BE 14 - zxmzy
   - 🇧🇪 BE 15 - zxmzy
+  - 🇧🇪 BE 16 - zxmzy
+  - 🇧🇪 BE 17 - zxmzy
+  - 🇧🇪 BE 18 - zxmzy
+  - 🇧🇪 BE 19 - zxmzy
+  - 🇧🇪 BE 20 - zxmzy
+  - 🇧🇪 BE 21 - zxmzy
+  - 🇧🇪 BE 22 - zxmzy
+  - 🇧🇪 BE 23 - zxmzy
+  - 🇧🇪 BE 24 - zxmzy
+  - 🇧🇪 BE 25 - zxmzy
+  - 🇧🇪 BE 26 - zxmzy
 rules:
 - MATCH,PROXIES

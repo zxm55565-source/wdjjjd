@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.17
+  servername: ''
 - name: 🇱🇻 LV 02 - zxmzy
   type: vmess
   server: 87.82.206.17
@@ -28,39 +28,6 @@ proxies:
   servername: ''
 - name: 🇱🇻 LV 03 - zxmzy
   type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 04 - zxmzy
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 05 - zxmzy
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 06 - zxmzy
-  type: vmess
   server: 87.82.206.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -70,50 +37,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇻 LV 07 - zxmzy
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 08 - zxmzy
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 09 - zxmzy
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
-- name: 🇱🇻 LV 10 - zxmzy
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
 proxy-groups:
 - name: PROXIES
   type: select
@@ -122,13 +45,6 @@ proxy-groups:
   - 🇱🇻 LV 01 - zxmzy
   - 🇱🇻 LV 02 - zxmzy
   - 🇱🇻 LV 03 - zxmzy
-  - 🇱🇻 LV 04 - zxmzy
-  - 🇱🇻 LV 05 - zxmzy
-  - 🇱🇻 LV 06 - zxmzy
-  - 🇱🇻 LV 07 - zxmzy
-  - 🇱🇻 LV 08 - zxmzy
-  - 🇱🇻 LV 09 - zxmzy
-  - 🇱🇻 LV 10 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -137,12 +53,5 @@ proxy-groups:
   - 🇱🇻 LV 01 - zxmzy
   - 🇱🇻 LV 02 - zxmzy
   - 🇱🇻 LV 03 - zxmzy
-  - 🇱🇻 LV 04 - zxmzy
-  - 🇱🇻 LV 05 - zxmzy
-  - 🇱🇻 LV 06 - zxmzy
-  - 🇱🇻 LV 07 - zxmzy
-  - 🇱🇻 LV 08 - zxmzy
-  - 🇱🇻 LV 09 - zxmzy
-  - 🇱🇻 LV 10 - zxmzy
 rules:
 - MATCH,PROXIES
