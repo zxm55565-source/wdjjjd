@@ -6,6 +6,113 @@ log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - zxmzy
   type: vless
+  server: 54.37.136.194
+  port: 2053
+  uuid: 9958519e-fd0b-4e73-8169-68d807f35c69
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 02 - zxmzy
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 🇫🇷 法国 (France) 03 - zxmzy
+  type: vmess
+  server: 91.134.35.106
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.134.35.106
+- name: 🇫🇷 法国 (France) 04 - zxmzy
+  type: vmess
+  server: 79.137.99.183
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 05 - zxmzy
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 06 - zxmzy
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 07 - zxmzy
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 08 - zxmzy
+  type: vmess
+  server: 167.17.64.54
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 09 - zxmzy
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 🇫🇷 法国 (France) 10 - zxmzy
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 11 - zxmzy
+  type: vless
   server: ov-france1.09vpn.com
   port: 80
   uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
@@ -17,62 +124,165 @@ proxies:
     path: /vless/
     headers:
       Host: ov-france1.09vpn.com
-- name: 🇫🇷 法国 (France) 02 - zxmzy
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 12 - zxmzy
+  type: vmess
+  server: 91.134.35.106
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇫🇷 法国 (France) 03 - zxmzy
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  tls: true
+  skip-cert-verify: true
+  servername: 91.134.35.106
+- name: 🇫🇷 法国 (France) 13 - zxmzy
+  type: vmess
+  server: 167.17.64.54
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇫🇷 法国 (France) 04 - zxmzy
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 14 - zxmzy
   type: ss
   server: 167.17.64.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 05 - zxmzy
+- name: 🇫🇷 法国 (France) 15 - zxmzy
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 16 - zxmzy
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 17 - zxmzy
+  type: vless
+  server: 45.80.215.8
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇫🇷 法国 (France) 18 - zxmzy
+  type: ss
+  server: 23.162.152.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
+  udp: true
+- name: 🇫🇷 法国 (France) 19 - zxmzy
   type: ss
   server: 23.162.152.22
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 06 - zxmzy
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
-- name: 🇫🇷 法国 (France) 07 - zxmzy
-  type: vless
-  server: 5.75.159.159
-  port: 443
-  uuid: 27f173b9-dccb-4f67-858a-a728bc26f1b1
+- name: 🇫🇷 法国 (France) 20 - zxmzy
+  type: vmess
+  server: 91.134.35.19
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: testas.hspro.xyz
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: testas.hspro.xyz
-- name: 🇫🇷 法国 (France) 08 - zxmzy
+  servername: ''
+- name: 🇫🇷 法国 (France) 21 - zxmzy
+  type: vmess
+  server: 91.134.35.39
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.134.35.39
+- name: 🇫🇷 法国 (France) 22 - zxmzy
+  type: ss
+  server: 167.17.64.175
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 23 - zxmzy
+  type: vless
+  server: 467753211adhhd26433.panlora.ir
+  port: 3390
+  uuid: 1cb82b51-4949-4f59-93b7-d51052454c9a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: UOa0v_JpSPRPMO6ABMM7tIir-GclotOVfnbI2WqJGVE
+  servername: www.hetzner.com
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 24 - zxmzy
+  type: ss
+  server: 38.109.228.110
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 25 - zxmzy
+  type: vmess
+  server: 172.99.189.60
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 26 - zxmzy
+  type: ss
+  server: 167.17.64.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 27 - zxmzy
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 28 - zxmzy
+  type: vmess
+  server: 91.134.35.39
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 29 - zxmzy
   type: vless
   server: 54.37.136.194
   port: 2053
@@ -84,14 +294,36 @@ proxies:
     public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
   servername: www.apple.com
   client-fingerprint: random
-- name: 🇫🇷 法国 (France) 09 - zxmzy
+- name: 🇫🇷 法国 (France) 30 - zxmzy
+  type: vmess
+  server: 91.134.35.39
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.134.35.39
+- name: 🇫🇷 法国 (France) 31 - zxmzy
   type: ss
   server: 79.137.99.183
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 10 - zxmzy
+- name: 🇫🇷 法国 (France) 32 - zxmzy
+  type: vmess
+  server: 91.134.54.237
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 91.134.54.237
+- name: 🇫🇷 法国 (France) 33 - zxmzy
   type: vmess
   server: 172.99.189.239
   port: 1270
@@ -102,68 +334,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 11 - zxmzy
-  type: ss
-  server: 38.109.228.110
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 12 - zxmzy
-  type: ss
-  server: 23.162.152.245
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
-  udp: true
-- name: 🇫🇷 法国 (France) 13 - zxmzy
-  type: vless
-  server: 54.37.136.194
-  port: 2053
-  uuid: 9958519e-fd0b-4e73-8169-68d807f35c69
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: pm3ipyg_kGjvoIz3_y1nm4BnrknM6JevsjKPv9kgWw8
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 14 - zxmzy
-  type: vmess
-  server: 46.105.222.156
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 15 - zxmzy
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
-- name: 🇫🇷 法国 (France) 16 - zxmzy
-  type: vmess
-  server: 91.134.35.19
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 17 - zxmzy
+- name: 🇫🇷 法国 (France) 34 - zxmzy
   type: vmess
   server: 46.105.222.155
   port: 1270
@@ -174,9 +345,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 18 - zxmzy
+- name: 🇫🇷 法国 (France) 35 - zxmzy
   type: vmess
-  server: 162.19.82.57
+  server: 91.134.54.237
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -184,52 +355,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 19 - zxmzy
-  type: vmess
-  server: 38.109.228.232
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 20 - zxmzy
-  type: ss
-  server: 167.17.64.128
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 21 - zxmzy
-  type: vless
-  server: 45.80.215.8
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: kuruish.org
-- name: 🇫🇷 法国 (France) 22 - zxmzy
-  type: vmess
-  server: 167.17.64.54
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 23 - zxmzy
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 91.134.54.237
 proxy-groups:
 - name: PROXIES
   type: select
@@ -258,6 +384,18 @@ proxy-groups:
   - 🇫🇷 法国 (France) 21 - zxmzy
   - 🇫🇷 法国 (France) 22 - zxmzy
   - 🇫🇷 法国 (France) 23 - zxmzy
+  - 🇫🇷 法国 (France) 24 - zxmzy
+  - 🇫🇷 法国 (France) 25 - zxmzy
+  - 🇫🇷 法国 (France) 26 - zxmzy
+  - 🇫🇷 法国 (France) 27 - zxmzy
+  - 🇫🇷 法国 (France) 28 - zxmzy
+  - 🇫🇷 法国 (France) 29 - zxmzy
+  - 🇫🇷 法国 (France) 30 - zxmzy
+  - 🇫🇷 法国 (France) 31 - zxmzy
+  - 🇫🇷 法国 (France) 32 - zxmzy
+  - 🇫🇷 法国 (France) 33 - zxmzy
+  - 🇫🇷 法国 (France) 34 - zxmzy
+  - 🇫🇷 法国 (France) 35 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -286,5 +424,17 @@ proxy-groups:
   - 🇫🇷 法国 (France) 21 - zxmzy
   - 🇫🇷 法国 (France) 22 - zxmzy
   - 🇫🇷 法国 (France) 23 - zxmzy
+  - 🇫🇷 法国 (France) 24 - zxmzy
+  - 🇫🇷 法国 (France) 25 - zxmzy
+  - 🇫🇷 法国 (France) 26 - zxmzy
+  - 🇫🇷 法国 (France) 27 - zxmzy
+  - 🇫🇷 法国 (France) 28 - zxmzy
+  - 🇫🇷 法国 (France) 29 - zxmzy
+  - 🇫🇷 法国 (France) 30 - zxmzy
+  - 🇫🇷 法国 (France) 31 - zxmzy
+  - 🇫🇷 法国 (France) 32 - zxmzy
+  - 🇫🇷 法国 (France) 33 - zxmzy
+  - 🇫🇷 法国 (France) 34 - zxmzy
+  - 🇫🇷 法国 (France) 35 - zxmzy
 rules:
 - MATCH,PROXIES
