@@ -6,32 +6,36 @@ log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - zxmzy
   type: ss
-  server: 23.166.88.65
+  server: 178.94.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 02 - zxmzy
   type: ss
-  server: 79.127.184.118
+  server: 186.190.215.124
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 03 - zxmzy
   type: ss
-  server: 82.153.233.45
+  server: 23.166.88.127
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 04 - zxmzy
-  type: ss
-  server: 79.127.184.75
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 23.166.88.92
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 23.166.88.92
 - name: 🇨🇭 CH 05 - zxmzy
   type: ss
   server: 23.166.88.147
@@ -41,49 +45,174 @@ proxies:
   udp: true
 - name: 🇨🇭 CH 06 - zxmzy
   type: ss
-  server: 79.127.184.104
+  server: 23.166.88.3
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 07 - zxmzy
   type: ss
-  server: 23.166.88.63
+  server: 79.127.184.116
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 08 - zxmzy
   type: ss
-  server: 186.190.215.207
+  server: 23.166.88.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 09 - zxmzy
   type: ss
-  server: 178.94.213.9
+  server: 23.166.88.65
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 10 - zxmzy
   type: ss
-  server: 23.166.88.3
+  server: 82.153.233.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 11 - zxmzy
   type: ss
-  server: 186.190.215.207
+  server: 186.190.215.60
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 12 - zxmzy
+  type: vmess
+  server: 23.166.88.92
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 23.166.88.92
+- name: 🇨🇭 CH 13 - zxmzy
   type: ss
-  server: 23.166.88.127
+  server: 82.153.233.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 14 - zxmzy
+  type: ss
+  server: 149.50.214.5
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 15 - zxmzy
+  type: ss
+  server: 186.190.215.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 16 - zxmzy
+  type: ss
+  server: 186.190.215.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 17 - zxmzy
+  type: ss
+  server: 186.190.215.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 18 - zxmzy
+  type: vmess
+  server: 178.83.209.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇭 CH 19 - zxmzy
+  type: ss
+  server: 79.127.184.118
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 20 - zxmzy
+  type: ss
+  server: 186.190.215.60
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 21 - zxmzy
+  type: ss
+  server: 208.69.78.133
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: 🇨🇭 CH 22 - zxmzy
+  type: vmess
+  server: 186.190.215.237
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇭 CH 23 - zxmzy
+  type: vmess
+  server: 23.166.88.92
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇭 CH 24 - zxmzy
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 25 - zxmzy
+  type: ss
+  server: 79.127.184.104
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 26 - zxmzy
+  type: vmess
+  server: 23.166.88.92
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 23.166.88.92
+- name: 🇨🇭 CH 27 - zxmzy
+  type: ss
+  server: 186.190.215.177
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -105,6 +234,21 @@ proxy-groups:
   - 🇨🇭 CH 10 - zxmzy
   - 🇨🇭 CH 11 - zxmzy
   - 🇨🇭 CH 12 - zxmzy
+  - 🇨🇭 CH 13 - zxmzy
+  - 🇨🇭 CH 14 - zxmzy
+  - 🇨🇭 CH 15 - zxmzy
+  - 🇨🇭 CH 16 - zxmzy
+  - 🇨🇭 CH 17 - zxmzy
+  - 🇨🇭 CH 18 - zxmzy
+  - 🇨🇭 CH 19 - zxmzy
+  - 🇨🇭 CH 20 - zxmzy
+  - 🇨🇭 CH 21 - zxmzy
+  - 🇨🇭 CH 22 - zxmzy
+  - 🇨🇭 CH 23 - zxmzy
+  - 🇨🇭 CH 24 - zxmzy
+  - 🇨🇭 CH 25 - zxmzy
+  - 🇨🇭 CH 26 - zxmzy
+  - 🇨🇭 CH 27 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -122,5 +266,20 @@ proxy-groups:
   - 🇨🇭 CH 10 - zxmzy
   - 🇨🇭 CH 11 - zxmzy
   - 🇨🇭 CH 12 - zxmzy
+  - 🇨🇭 CH 13 - zxmzy
+  - 🇨🇭 CH 14 - zxmzy
+  - 🇨🇭 CH 15 - zxmzy
+  - 🇨🇭 CH 16 - zxmzy
+  - 🇨🇭 CH 17 - zxmzy
+  - 🇨🇭 CH 18 - zxmzy
+  - 🇨🇭 CH 19 - zxmzy
+  - 🇨🇭 CH 20 - zxmzy
+  - 🇨🇭 CH 21 - zxmzy
+  - 🇨🇭 CH 22 - zxmzy
+  - 🇨🇭 CH 23 - zxmzy
+  - 🇨🇭 CH 24 - zxmzy
+  - 🇨🇭 CH 25 - zxmzy
+  - 🇨🇭 CH 26 - zxmzy
+  - 🇨🇭 CH 27 - zxmzy
 rules:
 - MATCH,PROXIES
