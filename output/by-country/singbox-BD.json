@@ -6,14 +6,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - zxmzy"
+        "🇧🇩 BD 01 - zxmzy",
+        "🇧🇩 BD 02 - zxmzy",
+        "🇧🇩 BD 03 - zxmzy",
+        "🇧🇩 BD 04 - zxmzy",
+        "🇧🇩 BD 05 - zxmzy",
+        "🇧🇩 BD 06 - zxmzy",
+        "🇧🇩 BD 07 - zxmzy",
+        "🇧🇩 BD 08 - zxmzy",
+        "🇧🇩 BD 09 - zxmzy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - zxmzy"
+        "🇧🇩 BD 01 - zxmzy",
+        "🇧🇩 BD 02 - zxmzy",
+        "🇧🇩 BD 03 - zxmzy",
+        "🇧🇩 BD 04 - zxmzy",
+        "🇧🇩 BD 05 - zxmzy",
+        "🇧🇩 BD 06 - zxmzy",
+        "🇧🇩 BD 07 - zxmzy",
+        "🇧🇩 BD 08 - zxmzy",
+        "🇧🇩 BD 09 - zxmzy"
       ],
       "url": "https://www.google.com/generate_204"
     },
