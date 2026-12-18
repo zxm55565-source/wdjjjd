@@ -6,22 +6,26 @@ log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01 - zxmzy
   type: vmess
-  server: 202.50.253.132
-  port: 11371
+  server: 185.164.175.62
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 202.50.253.132
+  servername: 185.164.175.62
 - name: 🇮🇹 意大利 (Italy) 02 - zxmzy
-  type: ss
-  server: 202.50.253.54
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 185.164.175.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇮🇹 意大利 (Italy) 03 - zxmzy
   type: vmess
   server: 202.50.253.42
@@ -32,29 +36,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 202.50.253.42
 - name: 🇮🇹 意大利 (Italy) 04 - zxmzy
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 202.50.253.132
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.132
 - name: 🇮🇹 意大利 (Italy) 05 - zxmzy
-  type: ss
-  server: 202.50.253.27
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 06 - zxmzy
-  type: ss
-  server: 185.164.175.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 07 - zxmzy
   type: vmess
   server: 202.50.253.42
   port: 11371
@@ -65,41 +59,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 202.50.253.42
-- name: 🇮🇹 意大利 (Italy) 08 - zxmzy
-  type: vmess
-  server: 185.164.175.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.26
-- name: 🇮🇹 意大利 (Italy) 09 - zxmzy
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 10 - zxmzy
-  type: ss
-  server: 202.50.253.128
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 11 - zxmzy
+- name: 🇮🇹 意大利 (Italy) 06 - zxmzy
   type: ss
   server: 57.131.27.21
   port: 8388
   cipher: aes-256-gcm
   password: itzvpn@321
   udp: true
-- name: 🇮🇹 意大利 (Italy) 12 - zxmzy
+- name: 🇮🇹 意大利 (Italy) 07 - zxmzy
+  type: ss
+  server: 202.50.253.45
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 08 - zxmzy
   type: vmess
-  server: 185.164.175.62
+  server: 81.22.36.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -107,10 +83,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 185.164.175.62
-- name: 🇮🇹 意大利 (Italy) 13 - zxmzy
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 09 - zxmzy
+  type: ss
+  server: 202.50.253.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 10 - zxmzy
   type: vmess
-  server: 185.164.175.33
+  server: 202.50.253.132
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -118,7 +101,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 185.164.175.33
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 11 - zxmzy
+  type: vmess
+  server: 202.50.253.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 12 - zxmzy
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 13 - zxmzy
+  type: ss
+  server: 202.50.253.27
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇹 意大利 (Italy) 14 - zxmzy
   type: vmess
   server: 185.164.175.42
@@ -132,7 +140,7 @@ proxies:
   servername: 185.164.175.42
 - name: 🇮🇹 意大利 (Italy) 15 - zxmzy
   type: vmess
-  server: 202.50.253.132
+  server: 185.164.175.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -140,10 +148,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 202.50.253.132
+  servername: 185.164.175.33
 - name: 🇮🇹 意大利 (Italy) 16 - zxmzy
   type: vmess
-  server: 81.22.36.8
+  server: 185.164.175.62
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -151,7 +159,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 185.164.175.62
 - name: 🇮🇹 意大利 (Italy) 17 - zxmzy
   type: ss
   server: 202.50.253.99
@@ -160,67 +168,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 18 - zxmzy
-  type: ss
-  server: 202.50.253.45
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 19 - zxmzy
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 20 - zxmzy
-  type: ss
-  server: 202.50.253.128
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 21 - zxmzy
-  type: vmess
-  server: 185.164.175.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.62
-- name: 🇮🇹 意大利 (Italy) 22 - zxmzy
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 23 - zxmzy
-  type: vmess
-  server: 185.164.175.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 24 - zxmzy
-  type: vmess
-  server: 185.164.175.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.62
-- name: 🇮🇹 意大利 (Italy) 25 - zxmzy
   type: vmess
   server: 202.50.253.42
   port: 11371
@@ -230,8 +177,47 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 202.50.253.42
-- name: 🇮🇹 意大利 (Italy) 26 - zxmzy
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 19 - zxmzy
+  type: vmess
+  server: 185.164.175.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.62
+- name: 🇮🇹 意大利 (Italy) 20 - zxmzy
+  type: ss
+  server: 202.50.253.54
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 21 - zxmzy
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 22 - zxmzy
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 23 - zxmzy
+  type: ss
+  server: 202.50.253.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 24 - zxmzy
   type: vmess
   server: 202.50.253.132
   port: 11371
@@ -241,7 +227,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 202.50.253.132
+- name: 🇮🇹 意大利 (Italy) 25 - zxmzy
+  type: vmess
+  server: 185.164.175.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.26
+- name: 🇮🇹 意大利 (Italy) 26 - zxmzy
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇹 意大利 (Italy) 27 - zxmzy
   type: ss
   server: 202.50.253.36
@@ -251,7 +255,14 @@ proxies:
   udp: true
 - name: 🇮🇹 意大利 (Italy) 28 - zxmzy
   type: ss
-  server: 202.50.253.81
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 29 - zxmzy
+  type: ss
+  server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -289,6 +300,7 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 26 - zxmzy
   - 🇮🇹 意大利 (Italy) 27 - zxmzy
   - 🇮🇹 意大利 (Italy) 28 - zxmzy
+  - 🇮🇹 意大利 (Italy) 29 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -322,5 +334,6 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 26 - zxmzy
   - 🇮🇹 意大利 (Italy) 27 - zxmzy
   - 🇮🇹 意大利 (Italy) 28 - zxmzy
+  - 🇮🇹 意大利 (Italy) 29 - zxmzy
 rules:
 - MATCH,PROXIES
