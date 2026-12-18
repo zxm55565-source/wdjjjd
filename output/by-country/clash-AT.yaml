@@ -13,18 +13,7 @@ proxies:
   udp: true
 - name: 🇦🇹 AT 02 - zxmzy
   type: vmess
-  server: 154.47.19.225
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇦🇹 AT 03 - zxmzy
-  type: vmess
-  server: 154.47.19.45
+  server: 82.110.60.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -32,7 +21,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.110.60.96
+- name: 🇦🇹 AT 03 - zxmzy
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
 - name: 🇦🇹 AT 04 - zxmzy
   type: vmess
   server: 31.77.117.17
@@ -46,6 +42,17 @@ proxies:
   servername: 31.77.117.17
 - name: 🇦🇹 AT 05 - zxmzy
   type: vmess
+  server: 154.47.19.45
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 06 - zxmzy
+  type: vmess
   server: 82.110.60.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -55,13 +62,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.110.60.96
-- name: 🇦🇹 AT 06 - zxmzy
-  type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  udp: true
 - name: 🇦🇹 AT 07 - zxmzy
   type: vmess
   server: 95.177.87.46
@@ -74,16 +74,12 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇦🇹 AT 08 - zxmzy
-  type: vmess
-  server: 82.110.60.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 154.47.19.43
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.60.96
 - name: 🇦🇹 AT 09 - zxmzy
   type: vmess
   server: 154.47.19.225
@@ -97,6 +93,17 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 10 - zxmzy
   type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 11 - zxmzy
+  type: vmess
   server: 95.177.87.58
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -106,13 +113,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 95.177.87.58
-- name: 🇦🇹 AT 11 - zxmzy
-  type: ss
-  server: 154.47.19.43
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
