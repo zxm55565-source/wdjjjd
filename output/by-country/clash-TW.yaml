@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - zxmzy
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -16,17 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - zxmzy
-  type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - zxmzy
   type: vmess
   server: 136.176.200.8
   port: 1270
@@ -37,9 +26,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - zxmzy
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - zxmzy
   type: vmess
   server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - zxmzy
+  type: vmess
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,8 +61,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 06 - zxmzy
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -71,6 +71,13 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - zxmzy
+  type: ss
+  server: 136.176.200.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇼 中国台湾 (Taiwan) 08 - zxmzy
   type: vmess
   server: 136.176.200.6
   port: 11371
@@ -81,27 +88,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 08 - zxmzy
+- name: 🇹🇼 中国台湾 (Taiwan) 09 - zxmzy
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.200.8
-- name: 🇹🇼 中国台湾 (Taiwan) 09 - zxmzy
-  type: ss
-  server: 136.176.200.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 10 - zxmzy
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -112,7 +112,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 11 - zxmzy
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -123,8 +123,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 12 - zxmzy
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -133,6 +133,17 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 13 - zxmzy
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 14 - zxmzy
   type: vmess
   server: 136.176.200.6
   port: 11371
@@ -143,7 +154,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 14 - zxmzy
+- name: 🇹🇼 中国台湾 (Taiwan) 15 - zxmzy
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 136.176.200.8
+- name: 🇹🇼 中国台湾 (Taiwan) 16 - zxmzy
   type: vmess
   server: 136.176.200.15
   port: 11371
@@ -154,20 +176,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 15 - zxmzy
-  type: ss
-  server: 136.176.200.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇼 中国台湾 (Taiwan) 16 - zxmzy
-  type: ss
-  server: 136.176.200.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇹🇼 中国台湾 (Taiwan) 17 - zxmzy
   type: vmess
   server: 136.176.200.8
@@ -181,7 +189,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 18 - zxmzy
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -189,7 +197,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 19 - zxmzy
   type: vmess
   server: 136.176.200.15
@@ -200,21 +208,21 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.200.15
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 20 - zxmzy
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 21 - zxmzy
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -247,7 +255,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 24 - zxmzy
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -255,18 +263,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 25 - zxmzy
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 26 - zxmzy
   type: vmess
   server: 136.176.200.8
@@ -280,19 +284,19 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 27 - zxmzy
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 28 - zxmzy
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -301,27 +305,23 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 29 - zxmzy
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 136.176.200.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 30 - zxmzy
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.200.8
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 31 - zxmzy
   type: vmess
   server: 136.176.200.8
@@ -335,7 +335,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 32 - zxmzy
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -346,7 +346,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 33 - zxmzy
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -354,10 +354,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 34 - zxmzy
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -379,7 +379,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 36 - zxmzy
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -387,11 +387,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 37 - zxmzy
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -409,7 +409,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 136.176.200.8
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 39 - zxmzy
   type: vmess
   server: 136.176.200.6
@@ -431,11 +431,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 41 - zxmzy
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -445,30 +445,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 42 - zxmzy
   type: vmess
-  server: 136.176.200.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 43 - zxmzy
-  type: vmess
   server: 136.176.200.6
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇼 中国台湾 (Taiwan) 44 - zxmzy
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -523,8 +501,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 40 - zxmzy
   - 🇹🇼 中国台湾 (Taiwan) 41 - zxmzy
   - 🇹🇼 中国台湾 (Taiwan) 42 - zxmzy
-  - 🇹🇼 中国台湾 (Taiwan) 43 - zxmzy
-  - 🇹🇼 中国台湾 (Taiwan) 44 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -572,7 +548,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 40 - zxmzy
   - 🇹🇼 中国台湾 (Taiwan) 41 - zxmzy
   - 🇹🇼 中国台湾 (Taiwan) 42 - zxmzy
-  - 🇹🇼 中国台湾 (Taiwan) 43 - zxmzy
-  - 🇹🇼 中国台湾 (Taiwan) 44 - zxmzy
 rules:
 - MATCH,PROXIES
