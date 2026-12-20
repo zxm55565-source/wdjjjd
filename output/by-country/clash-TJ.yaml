@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇹🇯 TJ 01 - zxmzy
   type: vmess
+  server: 186.241.190.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇹🇯 TJ 02 - zxmzy
+  type: vmess
   server: 186.241.190.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,17 +26,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 186.241.190.17
-- name: 🇹🇯 TJ 02 - zxmzy
-  type: vmess
-  server: 186.241.190.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇯 TJ 03 - zxmzy
   type: vmess
   server: 186.241.190.17
@@ -39,18 +39,7 @@ proxies:
   servername: ''
 - name: 🇹🇯 TJ 04 - zxmzy
   type: vmess
-  server: 186.241.190.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇹🇯 TJ 05 - zxmzy
-  type: vmess
-  server: 186.241.190.17
+  server: 186.241.190.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -58,8 +47,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇹🇯 TJ 06 - zxmzy
+  servername: 186.241.190.8
+- name: 🇹🇯 TJ 05 - zxmzy
   type: vmess
   server: 186.241.190.8
   port: 1270
@@ -70,9 +59,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇹🇯 TJ 06 - zxmzy
+  type: vmess
+  server: 186.241.190.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇯 TJ 07 - zxmzy
   type: vmess
-  server: 186.241.190.8
+  server: 186.241.190.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -80,7 +80,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 186.241.190.8
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
