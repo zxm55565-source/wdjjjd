@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇦🇺 澳大利亚 (Australia) 01 - zxmzy
   type: ss
-  server: 158.173.18.9
+  server: 158.173.18.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -21,15 +21,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇦🇺 澳大利亚 (Australia) 03 - zxmzy
-  type: ss
-  server: 158.173.18.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 04 - zxmzy
   type: vmess
   server: 158.173.18.8
   port: 1270
@@ -40,6 +33,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 04 - zxmzy
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇺 澳大利亚 (Australia) 05 - zxmzy
   type: vmess
   server: 158.173.18.8
@@ -52,24 +52,13 @@ proxies:
   skip-cert-verify: true
   servername: 158.173.18.8
 - name: 🇦🇺 澳大利亚 (Australia) 06 - zxmzy
-  type: vmess
-  server: 158.173.18.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇺 澳大利亚 (Australia) 07 - zxmzy
   type: ss
   server: 158.173.18.209
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 08 - zxmzy
+- name: 🇦🇺 澳大利亚 (Australia) 07 - zxmzy
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -79,8 +68,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇦🇺 澳大利亚 (Australia) 09 - zxmzy
+  servername: xmfhlpy.com
+- name: 🇦🇺 澳大利亚 (Australia) 08 - zxmzy
   type: vmess
   server: 158.173.18.8
   port: 1270
@@ -91,25 +80,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 158.173.18.8
-- name: 🇦🇺 澳大利亚 (Australia) 10 - zxmzy
-  type: vmess
-  server: 158.173.18.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇦🇺 澳大利亚 (Australia) 11 - zxmzy
-  type: ss
-  server: 158.173.18.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇺 澳大利亚 (Australia) 12 - zxmzy
+- name: 🇦🇺 澳大利亚 (Australia) 09 - zxmzy
   type: vmess
   server: 158.173.18.208
   port: 1270
@@ -120,9 +91,49 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇦🇺 澳大利亚 (Australia) 13 - zxmzy
+- name: 🇦🇺 澳大利亚 (Australia) 10 - zxmzy
+  type: ss
+  server: 158.173.18.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇦🇺 澳大利亚 (Australia) 11 - zxmzy
   type: vmess
   server: 158.173.18.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 12 - zxmzy
+  type: vmess
+  server: 158.173.18.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 13 - zxmzy
+  type: vmess
+  server: 158.173.18.208
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇺 澳大利亚 (Australia) 14 - zxmzy
+  type: vmess
+  server: 158.173.18.208
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -149,6 +160,7 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 11 - zxmzy
   - 🇦🇺 澳大利亚 (Australia) 12 - zxmzy
   - 🇦🇺 澳大利亚 (Australia) 13 - zxmzy
+  - 🇦🇺 澳大利亚 (Australia) 14 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -167,5 +179,6 @@ proxy-groups:
   - 🇦🇺 澳大利亚 (Australia) 11 - zxmzy
   - 🇦🇺 澳大利亚 (Australia) 12 - zxmzy
   - 🇦🇺 澳大利亚 (Australia) 13 - zxmzy
+  - 🇦🇺 澳大利亚 (Australia) 14 - zxmzy
 rules:
 - MATCH,PROXIES
