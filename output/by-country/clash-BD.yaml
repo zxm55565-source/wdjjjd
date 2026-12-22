@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇩 BD 01 - zxmzy
   type: vmess
-  server: 155.117.215.8
+  server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,17 +17,6 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 02 - zxmzy
   type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇩 BD 03 - zxmzy
-  type: vmess
   server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,10 +26,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇩 BD 04 - zxmzy
+- name: 🇧🇩 BD 03 - zxmzy
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -48,10 +37,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇧🇩 BD 04 - zxmzy
+  type: ss
+  server: 155.117.215.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇧🇩 BD 05 - zxmzy
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -80,37 +76,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.215.17
+  servername: ''
 - name: 🇧🇩 BD 08 - zxmzy
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇧🇩 BD 09 - zxmzy
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇩 BD 10 - zxmzy
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 11 - zxmzy
   type: vmess
   server: 155.117.215.8
   port: 1270
@@ -121,6 +88,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇩 BD 09 - zxmzy
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 10 - zxmzy
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇧🇩 BD 11 - zxmzy
+  type: ss
+  server: 155.117.215.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇧🇩 BD 12 - zxmzy
   type: vmess
   server: 155.117.215.15
@@ -134,68 +130,6 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 13 - zxmzy
   type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 14 - zxmzy
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 15 - zxmzy
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 16 - zxmzy
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 17 - zxmzy
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 18 - zxmzy
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 155.117.215.15
-- name: 🇧🇩 BD 19 - zxmzy
-  type: vmess
   server: 155.117.215.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -205,28 +139,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇧🇩 BD 20 - zxmzy
-  type: ss
-  server: 155.117.215.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 21 - zxmzy
+- name: 🇧🇩 BD 14 - zxmzy
   type: vmess
   server: 155.117.215.15
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 22 - zxmzy
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -253,14 +169,6 @@ proxy-groups:
   - 🇧🇩 BD 12 - zxmzy
   - 🇧🇩 BD 13 - zxmzy
   - 🇧🇩 BD 14 - zxmzy
-  - 🇧🇩 BD 15 - zxmzy
-  - 🇧🇩 BD 16 - zxmzy
-  - 🇧🇩 BD 17 - zxmzy
-  - 🇧🇩 BD 18 - zxmzy
-  - 🇧🇩 BD 19 - zxmzy
-  - 🇧🇩 BD 20 - zxmzy
-  - 🇧🇩 BD 21 - zxmzy
-  - 🇧🇩 BD 22 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -280,13 +188,5 @@ proxy-groups:
   - 🇧🇩 BD 12 - zxmzy
   - 🇧🇩 BD 13 - zxmzy
   - 🇧🇩 BD 14 - zxmzy
-  - 🇧🇩 BD 15 - zxmzy
-  - 🇧🇩 BD 16 - zxmzy
-  - 🇧🇩 BD 17 - zxmzy
-  - 🇧🇩 BD 18 - zxmzy
-  - 🇧🇩 BD 19 - zxmzy
-  - 🇧🇩 BD 20 - zxmzy
-  - 🇧🇩 BD 21 - zxmzy
-  - 🇧🇩 BD 22 - zxmzy
 rules:
 - MATCH,PROXIES
