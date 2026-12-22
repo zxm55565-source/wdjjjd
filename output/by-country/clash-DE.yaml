@@ -6,8 +6,30 @@ log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - zxmzy
   type: vmess
-  server: 82.153.62.133
+  server: 151.242.31.186
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.31.186
+- name: 🇩🇪 德国 (Germany) 02 - zxmzy
+  type: vmess
+  server: 64.204.147.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 64.204.147.42
+- name: 🇩🇪 德国 (Germany) 03 - zxmzy
+  type: vmess
+  server: 82.153.62.71
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -15,63 +37,46 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇩🇪 德国 (Germany) 02 - zxmzy
-  type: vmess
-  server: 185.176.204.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 03 - zxmzy
-  type: vmess
-  server: 151.242.31.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.87
 - name: 🇩🇪 德国 (Germany) 04 - zxmzy
-  type: vless
-  server: 172.66.44.124
-  port: 8443
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
+  type: ss
+  server: 79.127.141.103
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
 - name: 🇩🇪 德国 (Germany) 05 - zxmzy
-  type: vmess
-  server: 64.204.147.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.242.31.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.87
 - name: 🇩🇪 德国 (Germany) 06 - zxmzy
   type: ss
-  server: 158.173.140.209
+  server: 82.153.62.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇩🇪 德国 (Germany) 07 - zxmzy
+  type: vless
+  server: 46.62.152.237
+  port: 8009
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: hy.cksurge.ir
+- name: 🇩🇪 德国 (Germany) 08 - zxmzy
+  type: ss
+  server: 57.129.113.16
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  udp: true
+- name: 🇩🇪 德国 (Germany) 09 - zxmzy
   type: vmess
-  server: 82.153.62.80
+  server: 151.242.31.98
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -80,24 +85,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 08 - zxmzy
-  type: ss
-  server: 82.153.62.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 09 - zxmzy
-  type: ss
-  server: 64.204.147.234
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇩🇪 德国 (Germany) 10 - zxmzy
   type: vmess
-  server: 82.153.62.116
-  port: 1270
+  server: 151.242.31.141
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -107,15 +98,15 @@ proxies:
   servername: ''
 - name: 🇩🇪 德国 (Germany) 11 - zxmzy
   type: vmess
-  server: 64.204.147.15
-  port: 11371
+  server: 217.216.243.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 64.204.147.15
+  servername: ''
 - name: 🇩🇪 德国 (Germany) 12 - zxmzy
   type: vmess
   server: 64.204.147.15
@@ -126,8 +117,55 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 64.204.147.15
+  servername: ''
 - name: 🇩🇪 德国 (Germany) 13 - zxmzy
+  type: vmess
+  server: 64.204.147.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 64.204.147.15
+- name: 🇩🇪 德国 (Germany) 14 - zxmzy
+  type: vmess
+  server: 79.127.141.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 15 - zxmzy
+  type: ss
+  server: 64.204.147.180
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 16 - zxmzy
+  type: vmess
+  server: 151.242.31.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.31.53
+- name: 🇩🇪 德国 (Germany) 17 - zxmzy
+  type: ss
+  server: 151.242.31.180
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 18 - zxmzy
   type: vmess
   server: 82.153.62.151
   port: 11371
@@ -138,75 +176,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇩🇪 德国 (Germany) 14 - zxmzy
-  type: vmess
-  server: 82.153.62.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 15 - zxmzy
-  type: vless
-  server: 80.240.18.227
-  port: 10051
-  uuid: d161dcf1-fde2-44cc-b08d-d8944895e842
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-- name: 🇩🇪 德国 (Germany) 16 - zxmzy
-  type: ss
-  server: 82.153.62.108
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 17 - zxmzy
-  type: vmess
-  server: 217.216.246.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 18 - zxmzy
-  type: ss
-  server: 64.204.147.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇩🇪 德国 (Germany) 19 - zxmzy
-  type: ss
-  server: 64.204.147.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 20 - zxmzy
-  type: vmess
-  server: 64.204.147.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.188
-- name: 🇩🇪 德国 (Germany) 21 - zxmzy
   type: vmess
   server: 64.204.147.141
   port: 11371
@@ -216,53 +186,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 64.204.147.141
-- name: 🇩🇪 德国 (Germany) 22 - zxmzy
-  type: ss
-  server: 57.129.113.16
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  udp: true
-- name: 🇩🇪 德国 (Germany) 23 - zxmzy
-  type: ss
-  server: 64.204.147.180
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 24 - zxmzy
-  type: ss
-  server: 82.153.62.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 25 - zxmzy
-  type: vmess
-  server: 151.242.31.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 26 - zxmzy
-  type: vmess
-  server: 64.204.147.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇩🇪 德国 (Germany) 20 - zxmzy
+  type: ss
+  server: 151.242.31.126
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.78
-- name: 🇩🇪 德国 (Germany) 27 - zxmzy
+- name: 🇩🇪 德国 (Germany) 21 - zxmzy
   type: vmess
-  server: 151.242.31.53
+  server: 151.242.31.89
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -270,102 +204,32 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.31.53
-- name: 🇩🇪 德国 (Germany) 28 - zxmzy
-  type: vmess
-  server: 151.242.31.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.159
-- name: 🇩🇪 德国 (Germany) 29 - zxmzy
-  type: vmess
-  server: 82.153.62.187
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 30 - zxmzy
+- name: 🇩🇪 德国 (Germany) 22 - zxmzy
+  type: ss
+  server: 95.177.109.34
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 23 - zxmzy
   type: ss
   server: 217.216.242.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 31 - zxmzy
-  type: vmess
-  server: 178.208.179.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.208.179.8
-- name: 🇩🇪 德国 (Germany) 32 - zxmzy
-  type: vmess
-  server: 151.242.31.179
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.179
-- name: 🇩🇪 德国 (Germany) 33 - zxmzy
+- name: 🇩🇪 德国 (Germany) 24 - zxmzy
   type: ss
-  server: 64.204.147.189
+  server: 217.216.246.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 34 - zxmzy
+- name: 🇩🇪 德国 (Germany) 25 - zxmzy
   type: vmess
-  server: 151.242.31.53
+  server: 151.242.31.80
   port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 35 - zxmzy
-  type: vmess
-  server: 79.127.141.120
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 36 - zxmzy
-  type: vmess
-  server: 64.204.147.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.150
-- name: 🇩🇪 德国 (Germany) 37 - zxmzy
-  type: vmess
-  server: 64.204.147.78
-  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -373,9 +237,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇩🇪 德国 (Germany) 38 - zxmzy
+- name: 🇩🇪 德国 (Germany) 26 - zxmzy
   type: vmess
-  server: 193.108.119.87
+  server: 82.153.62.71
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -383,121 +247,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 39 - zxmzy
-  type: vmess
-  server: 82.153.62.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.153.62.8
-- name: 🇩🇪 德国 (Germany) 40 - zxmzy
-  type: vmess
-  server: 151.242.31.168
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 41 - zxmzy
-  type: vmess
-  server: 82.153.62.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.153.62.15
-- name: 🇩🇪 德国 (Germany) 42 - zxmzy
-  type: vmess
-  server: 82.153.62.153
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 43 - zxmzy
-  type: vmess
-  server: 151.242.31.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 44 - zxmzy
-  type: vmess
-  server: 64.204.147.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.87
-- name: 🇩🇪 德国 (Germany) 45 - zxmzy
-  type: vmess
-  server: 151.242.31.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.53
-- name: 🇩🇪 德国 (Germany) 46 - zxmzy
-  type: ss
-  server: 151.242.31.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 47 - zxmzy
-  type: vmess
-  server: 151.242.31.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 48 - zxmzy
-  type: ss
-  server: 82.153.62.190
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 49 - zxmzy
-  type: vmess
-  server: 64.204.147.249
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.249
-- name: 🇩🇪 德国 (Germany) 50 - zxmzy
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 27 - zxmzy
   type: vmess
   server: 64.204.147.197
   port: 1270
@@ -508,9 +259,244 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 64.204.147.197
+- name: 🇩🇪 德国 (Germany) 28 - zxmzy
+  type: vmess
+  server: 151.242.31.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 29 - zxmzy
+  type: vmess
+  server: 82.153.62.80
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 30 - zxmzy
+  type: ss
+  server: 82.153.62.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 31 - zxmzy
+  type: vmess
+  server: 82.153.62.162
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.62.162
+- name: 🇩🇪 德国 (Germany) 32 - zxmzy
+  type: vmess
+  server: 82.153.62.133
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇩🇪 德国 (Germany) 33 - zxmzy
+  type: vless
+  server: 84.75.64.151
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+  servername: c3c488t.de27.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 34 - zxmzy
+  type: ss
+  server: 64.204.147.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 35 - zxmzy
+  type: vmess
+  server: 185.176.204.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇩🇪 德国 (Germany) 36 - zxmzy
+  type: ss
+  server: 82.153.62.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 37 - zxmzy
+  type: vmess
+  server: 64.204.147.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 64.204.147.15
+- name: 🇩🇪 德国 (Germany) 38 - zxmzy
+  type: vmess
+  server: 95.177.109.37
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 39 - zxmzy
+  type: vmess
+  server: 64.204.147.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 64.204.147.42
+- name: 🇩🇪 德国 (Germany) 40 - zxmzy
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 41 - zxmzy
+  type: vmess
+  server: 217.216.242.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 42 - zxmzy
+  type: vmess
+  server: 82.153.62.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 43 - zxmzy
+  type: ss
+  server: 82.153.62.172
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 44 - zxmzy
+  type: ss
+  server: 82.153.62.154
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 45 - zxmzy
+  type: vmess
+  server: 217.216.246.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 46 - zxmzy
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
+    headers:
+      Host: 191.217.215.228
+- name: 🇩🇪 德国 (Germany) 47 - zxmzy
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: 191.217.215.228
+- name: 🇩🇪 德国 (Germany) 48 - zxmzy
+  type: ss
+  server: 64.204.147.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 49 - zxmzy
+  type: vmess
+  server: 64.204.147.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇩🇪 德国 (Germany) 50 - zxmzy
+  type: ss
+  server: 82.153.62.190
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇩🇪 德国 (Germany) 51 - zxmzy
   type: vmess
-  server: 64.204.147.240
+  server: 82.153.62.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -529,17 +515,24 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.242.31.159
 - name: 🇩🇪 德国 (Germany) 53 - zxmzy
   type: ss
-  server: 151.242.31.153
+  server: 64.204.147.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇩🇪 德国 (Germany) 54 - zxmzy
+  type: ss
+  server: 151.242.31.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 55 - zxmzy
   type: vmess
-  server: 151.242.31.60
+  server: 151.242.31.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -548,27 +541,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 55 - zxmzy
+- name: 🇩🇪 德国 (Germany) 56 - zxmzy
   type: ss
-  server: 64.204.147.198
+  server: 151.242.31.126
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 56 - zxmzy
-  type: vmess
-  server: 82.153.62.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇩🇪 德国 (Germany) 57 - zxmzy
   type: vmess
-  server: 79.127.141.119
+  server: 151.242.31.134
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -576,268 +558,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.242.31.134
 - name: 🇩🇪 德国 (Germany) 58 - zxmzy
-  type: ss
-  server: 79.127.141.106
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 82.153.62.135
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇩🇪 德国 (Germany) 59 - zxmzy
-  type: vmess
-  server: 82.153.62.187
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.153.62.187
-- name: 🇩🇪 德国 (Germany) 60 - zxmzy
-  type: vmess
-  server: 95.177.109.36
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 61 - zxmzy
-  type: vless
-  server: 94.103.168.210
-  port: 2087
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: yutrtgb.localip.ir
-- name: 🇩🇪 德国 (Germany) 62 - zxmzy
-  type: ss
-  server: 79.127.141.103
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 63 - zxmzy
-  type: vmess
-  server: 151.242.31.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 64 - zxmzy
-  type: ss
-  server: 82.153.62.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 65 - zxmzy
-  type: ss
-  server: 151.242.31.180
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 66 - zxmzy
-  type: vmess
-  server: 82.153.62.178
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.153.62.178
-- name: 🇩🇪 德国 (Germany) 67 - zxmzy
-  type: vmess
-  server: 178.208.178.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 68 - zxmzy
-  type: ss
-  server: 64.204.147.135
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 69 - zxmzy
-  type: vmess
-  server: 82.153.62.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 70 - zxmzy
-  type: vless
-  server: 94.103.168.62
-  port: 2087
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: r4rer3.iddns.ir
-- name: 🇩🇪 德国 (Germany) 71 - zxmzy
-  type: vless
-  server: 172.67.68.132
-  port: 2083
-  uuid: f72a1c13-8f4d-41f8-b481-4b1f753b1f8f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: CP48btUgNxQVhX0Yn.d3kVLCx9b2.wOrKERs.dev
-- name: 🇩🇪 德国 (Germany) 72 - zxmzy
-  type: vmess
-  server: 64.204.147.215
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.215
-- name: 🇩🇪 德国 (Germany) 73 - zxmzy
-  type: vmess
-  server: 151.242.31.159
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.159
-- name: 🇩🇪 德国 (Germany) 74 - zxmzy
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 75 - zxmzy
-  type: vmess
-  server: 151.242.31.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.87
-- name: 🇩🇪 德国 (Germany) 76 - zxmzy
-  type: vmess
-  server: 64.204.147.78
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.78
-- name: 🇩🇪 德国 (Germany) 77 - zxmzy
-  type: vmess
-  server: 151.242.31.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.6
-- name: 🇩🇪 德国 (Germany) 78 - zxmzy
-  type: vmess
-  server: 82.153.62.133
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 79 - zxmzy
-  type: vmess
-  server: 185.176.204.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.176.204.8
-- name: 🇩🇪 德国 (Germany) 80 - zxmzy
-  type: vmess
-  server: 95.177.109.37
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 81 - zxmzy
-  type: vmess
-  server: 82.153.62.144
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 82 - zxmzy
-  type: vless
-  server: 188.34.142.174
-  port: 444
-  uuid: da46ec1f-84ad-4470-866f-010b58357b19
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
-- name: 🇩🇪 德国 (Germany) 83 - zxmzy
   type: vmess
   server: 82.153.62.8
   port: 1270
@@ -848,38 +581,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 84 - zxmzy
+- name: 🇩🇪 德国 (Germany) 60 - zxmzy
   type: vmess
-  server: 82.153.62.153
-  port: 1270
+  server: 64.204.147.78
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 85 - zxmzy
-  type: ss
-  server: 151.242.31.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 86 - zxmzy
+  servername: None
+- name: 🇩🇪 德国 (Germany) 61 - zxmzy
   type: vmess
-  server: 82.153.62.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 87 - zxmzy
-  type: vmess
-  server: 178.208.179.8
+  server: 64.204.147.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -888,23 +603,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇩🇪 德国 (Germany) 88 - zxmzy
-  type: vless
-  server: 188.114.98.5
-  port: 443
-  uuid: c3647117-baf4-4072-a872-fc762fc24ec9
+- name: 🇩🇪 德国 (Germany) 62 - zxmzy
+  type: vmess
+  server: 217.216.243.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
-  network: ws
-  ws-opts:
-    path: /9ea36182644d0f1f?ed=2560
-    headers:
-      Host: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
-- name: 🇩🇪 德国 (Germany) 89 - zxmzy
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 63 - zxmzy
   type: vmess
-  server: 64.204.147.159
+  server: 151.242.31.159
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -913,7 +625,113 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 90 - zxmzy
+- name: 🇩🇪 德国 (Germany) 64 - zxmzy
+  type: vmess
+  server: 151.242.31.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 65 - zxmzy
+  type: vmess
+  server: 217.216.243.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 66 - zxmzy
+  type: vmess
+  server: 95.177.109.36
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 67 - zxmzy
+  type: vmess
+  server: 64.204.147.242
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 68 - zxmzy
+  type: vmess
+  server: 151.242.31.179
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 69 - zxmzy
+  type: vmess
+  server: 151.242.31.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.31.143
+- name: 🇩🇪 德国 (Germany) 70 - zxmzy
+  type: vmess
+  server: 82.153.62.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 71 - zxmzy
+  type: vless
+  server: 94.103.168.62
+  port: 2087
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: r4rer3.iddns.ir
+- name: 🇩🇪 德国 (Germany) 72 - zxmzy
+  type: vless
+  server: 94.103.168.62
+  port: 2087
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: uuyjnfbv.localip.ir
+- name: 🇩🇪 德国 (Germany) 73 - zxmzy
+  type: vmess
+  server: 151.242.31.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 74 - zxmzy
   type: vmess
   server: 151.242.31.186
   port: 11371
@@ -924,14 +742,103 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇩🇪 德国 (Germany) 91 - zxmzy
+- name: 🇩🇪 德国 (Germany) 75 - zxmzy
+  type: vmess
+  server: 64.204.147.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 64.204.147.78
+- name: 🇩🇪 德国 (Germany) 76 - zxmzy
+  type: vmess
+  server: 151.242.31.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 77 - zxmzy
+  type: vmess
+  server: 82.153.62.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇩🇪 德国 (Germany) 78 - zxmzy
   type: ss
-  server: 82.153.62.54
+  server: 151.242.31.180
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 92 - zxmzy
+- name: 🇩🇪 德国 (Germany) 79 - zxmzy
+  type: vmess
+  server: 82.153.62.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 80 - zxmzy
+  type: vmess
+  server: 64.204.147.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇩🇪 德国 (Germany) 81 - zxmzy
+  type: vless
+  server: 84.75.64.151
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+  servername: c3c488t.de27.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 82 - zxmzy
+  type: vmess
+  server: 178.208.179.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇩🇪 德国 (Germany) 83 - zxmzy
+  type: vmess
+  server: 64.204.147.249
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 84 - zxmzy
   type: vmess
   server: 151.242.31.188
   port: 1270
@@ -941,10 +848,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.31.188
-- name: 🇩🇪 德国 (Germany) 93 - zxmzy
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 85 - zxmzy
   type: vmess
-  server: 64.204.147.96
+  server: 64.204.147.141
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -952,10 +859,54 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇩🇪 德国 (Germany) 94 - zxmzy
+  servername: 64.204.147.141
+- name: 🇩🇪 德国 (Germany) 86 - zxmzy
+  type: vmess
+  server: 82.153.62.133
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇩🇪 德国 (Germany) 87 - zxmzy
+  type: vmess
+  server: 151.242.31.98
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 88 - zxmzy
+  type: vmess
+  server: 64.204.147.78
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 89 - zxmzy
+  type: vmess
+  server: 82.153.62.153
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 90 - zxmzy
   type: vless
-  server: s4.ir-learn.com
+  server: 108.61.210.19
   port: 443
   uuid: d5c55b67-3495-40f2-986e-7cf756e6addf
   udp: true
@@ -967,9 +918,49 @@ proxies:
     path: /Cpanel/api/logs/key=65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef
     headers:
       Host: s4.ir-learn.com
+- name: 🇩🇪 德国 (Germany) 91 - zxmzy
+  type: vmess
+  server: 151.242.31.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇩🇪 德国 (Germany) 92 - zxmzy
+  type: vmess
+  server: 82.153.62.162
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 93 - zxmzy
+  type: ss
+  server: 64.204.147.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 94 - zxmzy
+  type: vmess
+  server: 82.153.62.162
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.153.62.162
 - name: 🇩🇪 德国 (Germany) 95 - zxmzy
   type: vmess
-  server: 151.242.31.78
+  server: 82.153.62.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -977,22 +968,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇩🇪 德国 (Germany) 96 - zxmzy
   type: vmess
-  server: 64.204.147.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.51
-- name: 🇩🇪 德国 (Germany) 97 - zxmzy
-  type: vmess
-  server: 64.204.147.141
-  port: 11371
+  server: 82.153.62.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1000,15 +980,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇩🇪 德国 (Germany) 97 - zxmzy
+  type: ss
+  server: 158.173.140.209
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇩🇪 德国 (Germany) 98 - zxmzy
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  type: vmess
+  server: 151.242.31.134
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: hy.cksurge.ir
+  servername: 151.242.31.134
 - name: 🇩🇪 德国 (Germany) 99 - zxmzy
   type: vmess
   server: 151.242.31.159
@@ -1019,10 +1008,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 151.242.31.159
 - name: 🇩🇪 德国 (Germany) 100 - zxmzy
+  type: ss
+  server: 82.153.62.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 101 - zxmzy
   type: vmess
-  server: 151.242.31.17
+  server: 151.242.31.53
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1030,27 +1026,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.31.17
-- name: 🇩🇪 德国 (Germany) 101 - zxmzy
-  type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 102 - zxmzy
+  type: vmess
+  server: 151.242.31.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: hy.cksurge.ir
-- name: 🇩🇪 德国 (Germany) 102 - zxmzy
-  type: ss
-  server: 82.153.62.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 151.242.31.87
 - name: 🇩🇪 德国 (Germany) 103 - zxmzy
   type: vmess
-  server: 151.242.31.17
-  port: 1270
+  server: 64.204.147.240
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -1060,29 +1051,32 @@ proxies:
   servername: ''
 - name: 🇩🇪 德国 (Germany) 104 - zxmzy
   type: vmess
-  server: 64.204.147.242
-  port: 1270
+  server: 151.242.31.141
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 64.204.147.242
+  servername: 151.242.31.141
 - name: 🇩🇪 德国 (Germany) 105 - zxmzy
-  type: vmess
-  server: 158.173.140.208
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    headers:
+      Host: site.check-looks.space
 - name: 🇩🇪 德国 (Germany) 106 - zxmzy
   type: vmess
-  server: 64.204.147.26
+  server: 151.242.31.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1090,147 +1084,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇩🇪 德国 (Germany) 107 - zxmzy
-  type: vmess
-  server: 64.204.147.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇩🇪 德国 (Germany) 108 - zxmzy
-  type: vmess
-  server: 151.242.31.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 109 - zxmzy
-  type: vmess
-  server: 64.204.147.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇩🇪 德国 (Germany) 110 - zxmzy
-  type: vmess
-  server: 64.204.147.179
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.179
-- name: 🇩🇪 德国 (Germany) 111 - zxmzy
-  type: vmess
-  server: 151.242.31.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.96
-- name: 🇩🇪 德国 (Germany) 112 - zxmzy
-  type: vmess
-  server: 64.204.147.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.114
-- name: 🇩🇪 德国 (Germany) 113 - zxmzy
-  type: vmess
-  server: 82.153.62.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇩🇪 德国 (Germany) 114 - zxmzy
-  type: vmess
-  server: 64.204.147.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.87
-- name: 🇩🇪 德国 (Germany) 115 - zxmzy
-  type: vmess
-  server: 151.242.31.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 116 - zxmzy
-  type: vmess
-  server: 64.204.147.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇩🇪 德国 (Germany) 117 - zxmzy
-  type: vmess
-  server: 185.176.204.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇩🇪 德国 (Germany) 118 - zxmzy
-  type: vmess
-  server: 151.242.31.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.188
-- name: 🇩🇪 德国 (Germany) 119 - zxmzy
-  type: ss
-  server: 82.153.62.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 120 - zxmzy
   type: vless
   server: 188.114.97.6
   port: 2083
@@ -1244,29 +1099,9 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 121 - zxmzy
+- name: 🇩🇪 德国 (Germany) 108 - zxmzy
   type: vmess
-  server: 64.204.147.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.17
-- name: 🇩🇪 德国 (Germany) 122 - zxmzy
-  type: vless
-  server: 94.103.168.210
-  port: 2087
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: yutrtgb.localip.ir
-- name: 🇩🇪 德国 (Germany) 123 - zxmzy
-  type: vmess
-  server: 64.204.147.6
+  server: 64.204.147.249
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1274,223 +1109,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 64.204.147.6
-- name: 🇩🇪 德国 (Germany) 124 - zxmzy
-  type: vless
-  server: 104.16.250.250
-  port: 8443
-  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.hemip3575.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.hemip3575.workers.dev
-- name: 🇩🇪 德国 (Germany) 125 - zxmzy
-  type: vmess
-  server: 178.208.178.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.208.178.8
-- name: 🇩🇪 德国 (Germany) 126 - zxmzy
-  type: vmess
-  server: 82.153.62.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 127 - zxmzy
-  type: vless
-  server: 8.6.112.0
-  port: 443
-  uuid: e324f793-580c-43b7-9d23-58119efbcc9d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.cexop17836.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.cexop17836.workers.dev
-- name: 🇩🇪 德国 (Germany) 128 - zxmzy
-  type: vmess
-  server: 217.216.243.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 129 - zxmzy
-  type: vless
-  server: 57.129.41.216
-  port: 80
-  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: OV-Germany1.09vpn.com
-- name: 🇩🇪 德国 (Germany) 130 - zxmzy
-  type: vmess
-  server: 193.108.117.61
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇩🇪 德国 (Germany) 131 - zxmzy
-  type: vmess
-  server: 82.153.62.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇩🇪 德国 (Germany) 132 - zxmzy
-  type: ss
-  server: 64.204.147.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 133 - zxmzy
-  type: vmess
-  server: 151.242.31.186
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 134 - zxmzy
-  type: vless
-  server: 188.114.99.137
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: site.check-looks.space
-- name: 🇩🇪 德国 (Germany) 135 - zxmzy
-  type: vless
-  server: 94.103.168.62
-  port: 2087
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: uuyjnfbv.localip.ir
-- name: 🇩🇪 德国 (Germany) 136 - zxmzy
-  type: vmess
-  server: 151.242.31.179
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇩🇪 德国 (Germany) 137 - zxmzy
-  type: vmess
-  server: 64.204.147.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.143
-- name: 🇩🇪 德国 (Germany) 138 - zxmzy
-  type: vless
-  server: 94.103.168.94
-  port: 2087
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: wdefrer.iddns.ir
-- name: 🇩🇪 德国 (Germany) 139 - zxmzy
-  type: vmess
-  server: 151.242.31.141
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.141
-- name: 🇩🇪 德国 (Germany) 140 - zxmzy
-  type: vmess
-  server: 64.204.147.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.17
-- name: 🇩🇪 德国 (Germany) 141 - zxmzy
-  type: vless
-  server: 179.254.166.6
-  port: 443
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: voucherportal.cleanfoodshop.org
-  network: ws
-  ws-opts:
-    path: /media/ws/
-    headers:
-      Host: 179.254.166.6
-- name: 🇩🇪 德国 (Germany) 142 - zxmzy
-  type: vmess
-  server: 64.204.147.132
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇩🇪 德国 (Germany) 143 - zxmzy
+  servername: 64.204.147.249
+- name: 🇩🇪 德国 (Germany) 109 - zxmzy
   type: vmess
   server: 151.242.31.179
   port: 1270
@@ -1501,38 +1121,95 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.31.179
-- name: 🇩🇪 德国 (Germany) 144 - zxmzy
-  type: vmess
-  server: 82.153.62.133
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.153.62.133
-- name: 🇩🇪 德国 (Germany) 145 - zxmzy
-  type: vmess
-  server: 151.242.31.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.31.96
-- name: 🇩🇪 德国 (Germany) 146 - zxmzy
+- name: 🇩🇪 德国 (Germany) 110 - zxmzy
   type: ss
-  server: 151.242.31.117
+  server: 64.204.147.252
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 147 - zxmzy
+- name: 🇩🇪 德国 (Germany) 111 - zxmzy
+  type: vless
+  server: 108.61.210.19
+  port: 443
+  uuid: d5c55b67-3495-40f2-986e-7cf756e6addf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s4.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/api/logs/key=65se4fs85e556s5e5rf6se8r23se16e8fs5se4fsEFSEefffef
+    headers:
+      Host: s4.ir-learn.com
+- name: 🇩🇪 德国 (Germany) 112 - zxmzy
   type: vmess
-  server: 151.242.31.114
+  server: 64.204.147.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 64.204.147.15
+- name: 🇩🇪 德国 (Germany) 113 - zxmzy
+  type: vmess
+  server: 151.242.31.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇩🇪 德国 (Germany) 114 - zxmzy
+  type: vmess
+  server: 151.242.31.143
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.242.31.143
+- name: 🇩🇪 德国 (Germany) 115 - zxmzy
+  type: vless
+  server: 94.103.168.210
+  port: 2087
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: yutrtgb.localip.ir
+- name: 🇩🇪 德国 (Germany) 116 - zxmzy
+  type: vless
+  server: 94.103.168.210
+  port: 2087
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: yutrtgb.localip.ir
+- name: 🇩🇪 德国 (Germany) 117 - zxmzy
+  type: vless
+  server: inch.crossnet.ir
+  port: 443
+  uuid: 0c611872-b684-00a2-98b7-19ac69585e77
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: djweh9i8ltdsj.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /login
+    headers:
+      Host: djweh9i8ltdsj.cloudfront.net
+- name: 🇩🇪 德国 (Germany) 118 - zxmzy
+  type: vmess
+  server: 185.176.204.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1541,9 +1218,54 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 148 - zxmzy
+- name: 🇩🇪 德国 (Germany) 119 - zxmzy
   type: vmess
-  server: 82.153.62.69
+  server: ot.digistoretg.ir
+  port: 8989
+  uuid: 1e60c56c-43a8-43a0-a0fd-399abcf661c9
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 120 - zxmzy
+  type: vless
+  server: 185.125.50.21
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: 185.125.50.21
+- name: 🇩🇪 德国 (Germany) 121 - zxmzy
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: st3b6e5.rumedia-cdn.com
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: 191.217.215.228
+- name: 🇩🇪 德国 (Germany) 122 - zxmzy
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 123 - zxmzy
+  type: vmess
+  server: 82.153.62.187
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1552,14 +1274,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 149 - zxmzy
+- name: 🇩🇪 德国 (Germany) 124 - zxmzy
   type: ss
-  server: 151.242.31.18
+  server: 151.242.31.171
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 (Germany) 150 - zxmzy
+- name: 🇩🇪 德国 (Germany) 125 - zxmzy
   type: vless
   server: ov-germany1.09vpn.com
   port: 80
@@ -1572,9 +1294,34 @@ proxies:
     path: /vless/
     headers:
       Host: ov-germany1.09vpn.com
-- name: 🇩🇪 德国 (Germany) 151 - zxmzy
+- name: 🇩🇪 德国 (Germany) 126 - zxmzy
+  type: ss
+  server: 151.242.31.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 127 - zxmzy
+  type: vless
+  server: 94.103.168.94
+  port: 2087
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: wdefrer.iddns.ir
+- name: 🇩🇪 德国 (Germany) 128 - zxmzy
+  type: vless
+  server: 94.103.168.94
+  port: 2087
+  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: wdefrer.iddns.ir
+- name: 🇩🇪 德国 (Germany) 129 - zxmzy
   type: vmess
-  server: 151.242.31.69
+  server: 64.204.147.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1583,46 +1330,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇩🇪 德国 (Germany) 152 - zxmzy
-  type: ss
-  server: 145.79.177.201
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇩🇪 德国 (Germany) 153 - zxmzy
-  type: vless
-  server: 91.107.188.129
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 91.107.188.129
-- name: 🇩🇪 德国 (Germany) 154 - zxmzy
+- name: 🇩🇪 德国 (Germany) 130 - zxmzy
   type: vmess
-  server: 151.242.31.17
-  port: 1270
+  server: 82.153.62.142
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.31.17
-- name: 🇩🇪 德国 (Germany) 155 - zxmzy
-  type: ss
-  server: 151.242.31.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 156 - zxmzy
+  servername: 82.153.62.142
+- name: 🇩🇪 德国 (Germany) 131 - zxmzy
   type: vmess
   server: 82.153.62.26
   port: 1270
@@ -1632,56 +1351,16 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇩🇪 德国 (Germany) 157 - zxmzy
-  type: vmess
-  server: 64.204.147.197
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.197
-- name: 🇩🇪 德国 (Germany) 158 - zxmzy
+  servername: 82.153.62.26
+- name: 🇩🇪 德国 (Germany) 132 - zxmzy
   type: vless
-  server: wdefrer.iddns.ir
-  port: 2087
-  uuid: 92a188aa-2e86-4557-bd30-b2079a70f824
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: wdefrer.iddns.ir
-- name: 🇩🇪 德国 (Germany) 159 - zxmzy
-  type: ss
-  server: 82.153.62.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 160 - zxmzy
-  type: vmess
-  server: 64.204.147.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 64.204.147.87
-- name: 🇩🇪 德国 (Germany) 161 - zxmzy
-  type: vmess
-  server: 82.153.62.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: kuruish.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -1819,35 +1498,6 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 130 - zxmzy
   - 🇩🇪 德国 (Germany) 131 - zxmzy
   - 🇩🇪 德国 (Germany) 132 - zxmzy
-  - 🇩🇪 德国 (Germany) 133 - zxmzy
-  - 🇩🇪 德国 (Germany) 134 - zxmzy
-  - 🇩🇪 德国 (Germany) 135 - zxmzy
-  - 🇩🇪 德国 (Germany) 136 - zxmzy
-  - 🇩🇪 德国 (Germany) 137 - zxmzy
-  - 🇩🇪 德国 (Germany) 138 - zxmzy
-  - 🇩🇪 德国 (Germany) 139 - zxmzy
-  - 🇩🇪 德国 (Germany) 140 - zxmzy
-  - 🇩🇪 德国 (Germany) 141 - zxmzy
-  - 🇩🇪 德国 (Germany) 142 - zxmzy
-  - 🇩🇪 德国 (Germany) 143 - zxmzy
-  - 🇩🇪 德国 (Germany) 144 - zxmzy
-  - 🇩🇪 德国 (Germany) 145 - zxmzy
-  - 🇩🇪 德国 (Germany) 146 - zxmzy
-  - 🇩🇪 德国 (Germany) 147 - zxmzy
-  - 🇩🇪 德国 (Germany) 148 - zxmzy
-  - 🇩🇪 德国 (Germany) 149 - zxmzy
-  - 🇩🇪 德国 (Germany) 150 - zxmzy
-  - 🇩🇪 德国 (Germany) 151 - zxmzy
-  - 🇩🇪 德国 (Germany) 152 - zxmzy
-  - 🇩🇪 德国 (Germany) 153 - zxmzy
-  - 🇩🇪 德国 (Germany) 154 - zxmzy
-  - 🇩🇪 德国 (Germany) 155 - zxmzy
-  - 🇩🇪 德国 (Germany) 156 - zxmzy
-  - 🇩🇪 德国 (Germany) 157 - zxmzy
-  - 🇩🇪 德国 (Germany) 158 - zxmzy
-  - 🇩🇪 德国 (Germany) 159 - zxmzy
-  - 🇩🇪 德国 (Germany) 160 - zxmzy
-  - 🇩🇪 德国 (Germany) 161 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1985,34 +1635,5 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 130 - zxmzy
   - 🇩🇪 德国 (Germany) 131 - zxmzy
   - 🇩🇪 德国 (Germany) 132 - zxmzy
-  - 🇩🇪 德国 (Germany) 133 - zxmzy
-  - 🇩🇪 德国 (Germany) 134 - zxmzy
-  - 🇩🇪 德国 (Germany) 135 - zxmzy
-  - 🇩🇪 德国 (Germany) 136 - zxmzy
-  - 🇩🇪 德国 (Germany) 137 - zxmzy
-  - 🇩🇪 德国 (Germany) 138 - zxmzy
-  - 🇩🇪 德国 (Germany) 139 - zxmzy
-  - 🇩🇪 德国 (Germany) 140 - zxmzy
-  - 🇩🇪 德国 (Germany) 141 - zxmzy
-  - 🇩🇪 德国 (Germany) 142 - zxmzy
-  - 🇩🇪 德国 (Germany) 143 - zxmzy
-  - 🇩🇪 德国 (Germany) 144 - zxmzy
-  - 🇩🇪 德国 (Germany) 145 - zxmzy
-  - 🇩🇪 德国 (Germany) 146 - zxmzy
-  - 🇩🇪 德国 (Germany) 147 - zxmzy
-  - 🇩🇪 德国 (Germany) 148 - zxmzy
-  - 🇩🇪 德国 (Germany) 149 - zxmzy
-  - 🇩🇪 德国 (Germany) 150 - zxmzy
-  - 🇩🇪 德国 (Germany) 151 - zxmzy
-  - 🇩🇪 德国 (Germany) 152 - zxmzy
-  - 🇩🇪 德国 (Germany) 153 - zxmzy
-  - 🇩🇪 德国 (Germany) 154 - zxmzy
-  - 🇩🇪 德国 (Germany) 155 - zxmzy
-  - 🇩🇪 德国 (Germany) 156 - zxmzy
-  - 🇩🇪 德国 (Germany) 157 - zxmzy
-  - 🇩🇪 德国 (Germany) 158 - zxmzy
-  - 🇩🇪 德国 (Germany) 159 - zxmzy
-  - 🇩🇪 德国 (Germany) 160 - zxmzy
-  - 🇩🇪 德国 (Germany) 161 - zxmzy
 rules:
 - MATCH,PROXIES

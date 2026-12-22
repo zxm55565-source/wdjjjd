@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇪🇪 EE 01 - zxmzy
   type: ss
-  server: 158.173.197.18
+  server: 158.173.197.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -35,22 +35,15 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇪🇪 EE 04 - zxmzy
   type: ss
-  server: 5.253.176.70
+  server: 158.173.197.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇪 EE 05 - zxmzy
-  type: ss
-  server: 158.173.197.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇪 EE 06 - zxmzy
   type: vmess
-  server: 158.173.197.15
-  port: 11371
+  server: 158.173.197.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -68,7 +61,6 @@ proxy-groups:
   - 🇪🇪 EE 03 - zxmzy
   - 🇪🇪 EE 04 - zxmzy
   - 🇪🇪 EE 05 - zxmzy
-  - 🇪🇪 EE 06 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,6 +71,5 @@ proxy-groups:
   - 🇪🇪 EE 03 - zxmzy
   - 🇪🇪 EE 04 - zxmzy
   - 🇪🇪 EE 05 - zxmzy
-  - 🇪🇪 EE 06 - zxmzy
 rules:
 - MATCH,PROXIES

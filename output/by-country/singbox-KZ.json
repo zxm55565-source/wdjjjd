@@ -6,16 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇷 GR 01 - zxmzy",
-        "🇬🇷 GR 02 - zxmzy"
+        "🇰🇿 KZ 01 - zxmzy",
+        "🇰🇿 KZ 02 - zxmzy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇷 GR 01 - zxmzy",
-        "🇬🇷 GR 02 - zxmzy"
+        "🇰🇿 KZ 01 - zxmzy",
+        "🇰🇿 KZ 02 - zxmzy"
       ],
       "url": "https://www.google.com/generate_204"
     },

@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 78.105.114.15
+  servername: ''
 - name: 🇨🇴 CO 02 - zxmzy
   type: vmess
   server: 78.105.114.15
