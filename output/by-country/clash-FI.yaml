@@ -5,6 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - zxmzy
+  type: vless
+  server: 82.24.154.213
+  port: 443
+  uuid: e5d459ef-25e2-41dd-a831-99952c9f5805
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: xHVXc6expS0bsOsNYMin0j4ekHlc0q5OgDomyfS8_3o
+  servername: a3196936.de36.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇫🇮 FI 02 - zxmzy
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 03 - zxmzy
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -15,14 +34,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 107.149.35.6
-- name: 🇫🇮 FI 02 - zxmzy
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 03 - zxmzy
+- name: 🇫🇮 FI 04 - zxmzy
   type: vmess
   server: 107.149.35.15
   port: 11371
@@ -33,23 +45,30 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 04 - zxmzy
-  type: ss
-  server: 107.149.35.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇫🇮 FI 05 - zxmzy
   type: vless
-  server: 46.62.152.237
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  server: 164.5.225.125
+  port: 443
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: hy.cksurge.ir
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: chrome
 - name: 🇫🇮 FI 06 - zxmzy
+  type: vmess
+  server: 107.149.35.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇮 FI 07 - zxmzy
   type: vmess
   server: 107.149.35.15
   port: 11371
@@ -71,6 +90,7 @@ proxy-groups:
   - 🇫🇮 FI 04 - zxmzy
   - 🇫🇮 FI 05 - zxmzy
   - 🇫🇮 FI 06 - zxmzy
+  - 🇫🇮 FI 07 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -82,5 +102,6 @@ proxy-groups:
   - 🇫🇮 FI 04 - zxmzy
   - 🇫🇮 FI 05 - zxmzy
   - 🇫🇮 FI 06 - zxmzy
+  - 🇫🇮 FI 07 - zxmzy
 rules:
 - MATCH,PROXIES
