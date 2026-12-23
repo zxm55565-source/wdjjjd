@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - zxmzy
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 02 - zxmzy
   type: vmess
   server: 107.149.35.6
   port: 11371
@@ -15,7 +22,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 107.149.35.6
-- name: 🇫🇮 FI 02 - zxmzy
+- name: 🇫🇮 FI 03 - zxmzy
   type: vmess
   server: 107.149.35.15
   port: 11371
@@ -26,7 +33,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 03 - zxmzy
+- name: 🇫🇮 FI 04 - zxmzy
   type: vmess
   server: 107.149.35.17
   port: 1270
@@ -37,7 +44,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇮 FI 04 - zxmzy
+- name: 🇫🇮 FI 05 - zxmzy
   type: vmess
   server: 107.149.35.15
   port: 11371
@@ -48,12 +55,12 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 05 - zxmzy
+- name: 🇫🇮 FI 06 - zxmzy
   type: ss
-  server: 213.176.92.148
-  port: 40647
+  server: 107.149.35.18
+  port: 19999
   cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 proxy-groups:
 - name: PROXIES
@@ -65,6 +72,7 @@ proxy-groups:
   - 🇫🇮 FI 03 - zxmzy
   - 🇫🇮 FI 04 - zxmzy
   - 🇫🇮 FI 05 - zxmzy
+  - 🇫🇮 FI 06 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -75,5 +83,6 @@ proxy-groups:
   - 🇫🇮 FI 03 - zxmzy
   - 🇫🇮 FI 04 - zxmzy
   - 🇫🇮 FI 05 - zxmzy
+  - 🇫🇮 FI 06 - zxmzy
 rules:
 - MATCH,PROXIES
