@@ -6,25 +6,7 @@ log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - zxmzy
   type: vmess
-  server: 168.222.66.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 02 - zxmzy
-  type: ss
-  server: 168.222.66.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇷 土耳其 (Turkey) 03 - zxmzy
-  type: vmess
-  server: TR.SwagVip.sbs
+  server: 153.52.92.229
   port: 11652
   uuid: a98a1e56-1e67-41a8-854d-1fab53760019
   alterId: 0
@@ -37,7 +19,7 @@ proxies:
     path: SwagMeli
     headers:
       Host: SwagMeli
-- name: 🇹🇷 土耳其 (Turkey) 04 - zxmzy
+- name: 🇹🇷 土耳其 (Turkey) 02 - zxmzy
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -48,6 +30,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 03 - zxmzy
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇷 土耳其 (Turkey) 04 - zxmzy
+  type: ss
+  server: 168.222.66.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇹🇷 土耳其 (Turkey) 05 - zxmzy
   type: vmess
   server: 168.222.66.15
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 168.222.66.15
 - name: 🇹🇷 土耳其 (Turkey) 06 - zxmzy
   type: vmess
   server: 168.222.66.15
@@ -82,16 +82,24 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇷 土耳其 (Turkey) 08 - zxmzy
-  type: ss
-  server: 168.222.66.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: TR.SwagVip.sbs
+  port: 11652
+  uuid: a98a1e56-1e67-41a8-854d-1fab53760019
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: SwagMeli
+    headers:
+      Host: SwagMeli
 - name: 🇹🇷 土耳其 (Turkey) 09 - zxmzy
   type: vmess
-  server: 168.222.66.17
-  port: 1270
+  server: 168.222.66.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto

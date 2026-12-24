@@ -12,6 +12,26 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇱 CL 02 - zxmzy
+  type: vless
+  server: 213.176.95.221
+  port: 443
+  uuid: f85c938a-8d24-434f-8127-310d23375711
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: shelbycdn.mahsoftstore.ir.
+- name: 🇨🇱 CL 03 - zxmzy
+  type: vmess
+  server: 207.210.103.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 207.210.103.6
+- name: 🇨🇱 CL 04 - zxmzy
   type: vmess
   server: 207.210.103.6
   port: 11371
@@ -22,7 +42,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇨🇱 CL 03 - zxmzy
+- name: 🇨🇱 CL 05 - zxmzy
   type: ss
   server: 207.210.103.18
   port: 19999
@@ -37,6 +57,8 @@ proxy-groups:
   - 🇨🇱 CL 01 - zxmzy
   - 🇨🇱 CL 02 - zxmzy
   - 🇨🇱 CL 03 - zxmzy
+  - 🇨🇱 CL 04 - zxmzy
+  - 🇨🇱 CL 05 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +67,7 @@ proxy-groups:
   - 🇨🇱 CL 01 - zxmzy
   - 🇨🇱 CL 02 - zxmzy
   - 🇨🇱 CL 03 - zxmzy
+  - 🇨🇱 CL 04 - zxmzy
+  - 🇨🇱 CL 05 - zxmzy
 rules:
 - MATCH,PROXIES
