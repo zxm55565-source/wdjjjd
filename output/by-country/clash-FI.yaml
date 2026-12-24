@@ -5,17 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - zxmzy
-  type: vless
-  server: 79.182.72.114
-  port: 443
-  uuid: 2fd63417-41cd-49a4-837f-19b897ac218f
+  type: vmess
+  server: 107.149.35.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: 5hszw5Zq3YTt9rTkwP-5Qar08BHJvxukV_GwcgxLJm4
-  servername: 52ca57t.fi25.corvelin.icu
-  client-fingerprint: chrome
+  servername: ''
 - name: 🇫🇮 FI 02 - zxmzy
   type: ss
   server: 213.176.92.148
@@ -34,17 +33,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇮 FI 04 - zxmzy
-  type: vmess
-  server: 107.149.35.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,7 +41,6 @@ proxy-groups:
   - 🇫🇮 FI 01 - zxmzy
   - 🇫🇮 FI 02 - zxmzy
   - 🇫🇮 FI 03 - zxmzy
-  - 🇫🇮 FI 04 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,6 +49,5 @@ proxy-groups:
   - 🇫🇮 FI 01 - zxmzy
   - 🇫🇮 FI 02 - zxmzy
   - 🇫🇮 FI 03 - zxmzy
-  - 🇫🇮 FI 04 - zxmzy
 rules:
 - MATCH,PROXIES
