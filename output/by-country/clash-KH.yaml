@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇭 KH 01 - zxmzy
-  type: vmess
-  server: 164.37.216.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 164.37.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇰🇭 KH 02 - zxmzy
   type: ss
   server: 164.37.216.18
@@ -23,13 +19,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇰🇭 KH 03 - zxmzy
-  type: ss
-  server: 164.37.216.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇭 KH 04 - zxmzy
   type: vmess
   server: 164.37.216.15
   port: 11371
@@ -40,10 +29,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇭 KH 05 - zxmzy
+- name: 🇰🇭 KH 04 - zxmzy
   type: vmess
   server: 164.37.216.17
   port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇭 KH 05 - zxmzy
+  type: vmess
+  server: 164.37.216.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -73,17 +73,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇭 KH 08 - zxmzy
-  type: vmess
-  server: 164.37.216.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -96,7 +85,6 @@ proxy-groups:
   - 🇰🇭 KH 05 - zxmzy
   - 🇰🇭 KH 06 - zxmzy
   - 🇰🇭 KH 07 - zxmzy
-  - 🇰🇭 KH 08 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -109,6 +97,5 @@ proxy-groups:
   - 🇰🇭 KH 05 - zxmzy
   - 🇰🇭 KH 06 - zxmzy
   - 🇰🇭 KH 07 - zxmzy
-  - 🇰🇭 KH 08 - zxmzy
 rules:
 - MATCH,PROXIES
