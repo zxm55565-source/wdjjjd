@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - zxmzy
   type: vless
-  server: 172.67.161.104
+  server: 104.25.240.209
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -20,35 +20,34 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 02 - zxmzy
   type: vless
-  server: www.npmjs.com
+  server: 162.159.249.219
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: b538377e-c372-414d-bd02-becfed21852f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: shazam.wbciran.com
   network: ws
   ws-opts:
-    path: /
+    path: /u7HtaBd
     headers:
-      Host: xx.jimobenpao.com
+      Host: shazam.wbciran.com
 - name: 🌐 其他地区 (Other) 03 - zxmzy
   type: vless
-  server: 104.18.94.107
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: eu02.123450908.xyz
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /
+    path: /rain1226
     headers:
-      Host: xx.jimobenpao.com
+      Host: eu02.123450908.xyz
 - name: 🌐 其他地区 (Other) 04 - zxmzy
   type: vless
-  server: www.hltv.org
+  server: 172.64.150.17
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -62,18 +61,17 @@ proxies:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 05 - zxmzy
   type: vless
-  server: 188.114.98.0
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: eu02.123450908.xyz
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
   network: ws
   ws-opts:
-    path: /
+    path: /rain1226
     headers:
-      Host: xx.jimobenpao.com
+      Host: eu02.123450908.xyz
 - name: 🌐 其他地区 (Other) 06 - zxmzy
   type: vless
   server: 104.26.0.1
@@ -87,6 +85,62 @@ proxies:
     path: /rain1226
     headers:
       Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 07 - zxmzy
+  type: vless
+  server: 104.18.93.7
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 08 - zxmzy
+  type: vless
+  server: 104.16.180.112
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 09 - zxmzy
+  type: vless
+  server: 172.67.161.104
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🌐 其他地区 (Other) 10 - zxmzy
+  type: vless
+  server: 104.16.180.112
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -98,6 +152,10 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - zxmzy
   - 🌐 其他地区 (Other) 05 - zxmzy
   - 🌐 其他地区 (Other) 06 - zxmzy
+  - 🌐 其他地区 (Other) 07 - zxmzy
+  - 🌐 其他地区 (Other) 08 - zxmzy
+  - 🌐 其他地区 (Other) 09 - zxmzy
+  - 🌐 其他地区 (Other) 10 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -109,5 +167,9 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - zxmzy
   - 🌐 其他地区 (Other) 05 - zxmzy
   - 🌐 其他地区 (Other) 06 - zxmzy
+  - 🌐 其他地区 (Other) 07 - zxmzy
+  - 🌐 其他地区 (Other) 08 - zxmzy
+  - 🌐 其他地区 (Other) 09 - zxmzy
+  - 🌐 其他地区 (Other) 10 - zxmzy
 rules:
 - MATCH,PROXIES
