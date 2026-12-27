@@ -6,7 +6,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - zxmzy",
+        "🇺🇸 美国 (United States) 01 (家宽) - zxmzy",
         "🇯🇵 日本 (Japan) 02 (家宽) - zxmzy"
       ]
     },
@@ -14,7 +14,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - zxmzy",
+        "🇺🇸 美国 (United States) 01 (家宽) - zxmzy",
         "🇯🇵 日本 (Japan) 02 (家宽) - zxmzy"
       ],
       "url": "https://www.google.com/generate_204"
