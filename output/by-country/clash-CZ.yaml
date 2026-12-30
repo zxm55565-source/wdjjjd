@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇨🇿 CZ 02 - zxmzy
   type: vmess
   server: 91.146.124.8
@@ -25,73 +25,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇨🇿 CZ 03 - zxmzy
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 04 - zxmzy
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 05 - zxmzy
-  type: vless
-  server: 81.2.237.88
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 06 - zxmzy
-  type: vless
-  server: 81.2.237.88
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 07 - zxmzy
-  type: vless
-  server: 81.2.237.88
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 08 - zxmzy
-  type: vmess
-  server: 91.146.124.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 91.146.124.8
-- name: 🇨🇿 CZ 09 - zxmzy
-  type: vless
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: arubcheck2.footballfantasyforum.com
-- name: 🇨🇿 CZ 10 - zxmzy
   type: ss
   server: 152.233.16.130
   port: 19999
@@ -106,13 +41,6 @@ proxy-groups:
   - 🇨🇿 CZ 01 - zxmzy
   - 🇨🇿 CZ 02 - zxmzy
   - 🇨🇿 CZ 03 - zxmzy
-  - 🇨🇿 CZ 04 - zxmzy
-  - 🇨🇿 CZ 05 - zxmzy
-  - 🇨🇿 CZ 06 - zxmzy
-  - 🇨🇿 CZ 07 - zxmzy
-  - 🇨🇿 CZ 08 - zxmzy
-  - 🇨🇿 CZ 09 - zxmzy
-  - 🇨🇿 CZ 10 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -121,12 +49,5 @@ proxy-groups:
   - 🇨🇿 CZ 01 - zxmzy
   - 🇨🇿 CZ 02 - zxmzy
   - 🇨🇿 CZ 03 - zxmzy
-  - 🇨🇿 CZ 04 - zxmzy
-  - 🇨🇿 CZ 05 - zxmzy
-  - 🇨🇿 CZ 06 - zxmzy
-  - 🇨🇿 CZ 07 - zxmzy
-  - 🇨🇿 CZ 08 - zxmzy
-  - 🇨🇿 CZ 09 - zxmzy
-  - 🇨🇿 CZ 10 - zxmzy
 rules:
 - MATCH,PROXIES
