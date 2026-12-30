@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇸🇨 SC 01 - zxmzy"
+        "🇮🇷 IR 01 - zxmzy",
+        "🇮🇷 IR 02 - zxmzy",
+        "🇮🇷 IR 03 - zxmzy",
+        "🇮🇷 IR 04 - zxmzy"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇸🇨 SC 01 - zxmzy"
+        "🇮🇷 IR 01 - zxmzy",
+        "🇮🇷 IR 02 - zxmzy",
+        "🇮🇷 IR 03 - zxmzy",
+        "🇮🇷 IR 04 - zxmzy"
       ],
       "url": "https://www.google.com/generate_204"
     },
