@@ -32,8 +32,41 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.235.17
+  servername: ''
 - name: 🇪🇬 EG 04 - zxmzy
+  type: vmess
+  server: 87.83.235.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇬 EG 05 - zxmzy
+  type: vmess
+  server: 87.83.235.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇪🇬 EG 06 - zxmzy
+  type: vmess
+  server: 87.83.235.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.83.235.17
+- name: 🇪🇬 EG 07 - zxmzy
   type: vmess
   server: 87.83.235.8
   port: 1270
@@ -53,6 +86,9 @@ proxy-groups:
   - 🇪🇬 EG 02 - zxmzy
   - 🇪🇬 EG 03 - zxmzy
   - 🇪🇬 EG 04 - zxmzy
+  - 🇪🇬 EG 05 - zxmzy
+  - 🇪🇬 EG 06 - zxmzy
+  - 🇪🇬 EG 07 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +98,8 @@ proxy-groups:
   - 🇪🇬 EG 02 - zxmzy
   - 🇪🇬 EG 03 - zxmzy
   - 🇪🇬 EG 04 - zxmzy
+  - 🇪🇬 EG 05 - zxmzy
+  - 🇪🇬 EG 06 - zxmzy
+  - 🇪🇬 EG 07 - zxmzy
 rules:
 - MATCH,PROXIES
