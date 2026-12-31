@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇳🇴 NO 01 - zxmzy
   type: vmess
-  server: 84.75.165.17
-  port: 1270
+  server: 82.40.51.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -17,7 +17,7 @@ proxies:
   servername: None
 - name: 🇳🇴 NO 02 - zxmzy
   type: vmess
-  server: 82.40.51.17
+  server: 84.75.165.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -25,30 +25,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.40.51.17
+  servername: ''
 - name: 🇳🇴 NO 03 - zxmzy
-  type: vmess
-  server: 82.40.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.40.51.15
-- name: 🇳🇴 NO 04 - zxmzy
-  type: vmess
-  server: 82.40.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇳🇴 NO 05 - zxmzy
   type: vmess
   server: 84.75.165.6
   port: 11371
@@ -59,9 +37,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇳🇴 NO 06 - zxmzy
+- name: 🇳🇴 NO 04 - zxmzy
   type: vmess
-  server: 84.75.165.24
+  server: 84.75.165.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇳🇴 NO 05 - zxmzy
+  type: vmess
+  server: 82.40.51.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -69,8 +58,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇳🇴 NO 07 - zxmzy
+  servername: 82.40.51.15
+- name: 🇳🇴 NO 06 - zxmzy
   type: vmess
   server: 84.75.165.26
   port: 1270
@@ -81,10 +70,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇳🇴 NO 08 - zxmzy
+- name: 🇳🇴 NO 07 - zxmzy
   type: vmess
-  server: 84.75.165.26
-  port: 1270
+  server: 84.75.165.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -92,6 +81,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇳🇴 NO 08 - zxmzy
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.40.51.17
 proxy-groups:
 - name: PROXIES
   type: select
