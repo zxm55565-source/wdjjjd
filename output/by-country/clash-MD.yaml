@@ -43,7 +43,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇲🇩 MD 05 - zxmzy
   type: ss
   server: 158.173.196.82
