@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - zxmzy
   type: vmess
-  server: 163.8.44.17
+  server: 82.47.148.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -16,41 +16,17 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇯🇵 日本 (Japan) 02 - zxmzy
-  type: ss
-  server: 8.209.221.90
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 03 - zxmzy
-  type: ss
-  server: 8.216.9.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 04 - zxmzy
-  type: ss
-  server: 149.88.103.207
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇯🇵 日本 (Japan) 05 - zxmzy
-  type: vless
-  server: 172.67.156.147
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  type: vmess
+  server: 82.47.148.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 06 - zxmzy
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 03 - zxmzy
   type: vless
   server: 85.234.83.253
   port: 443
@@ -59,44 +35,32 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 85.234.83.253
+- name: 🇯🇵 日本 (Japan) 04 - zxmzy
+  type: ss
+  server: 8.216.6.223
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 05 - zxmzy
+  type: ss
+  server: 163.8.44.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 (Japan) 06 - zxmzy
+  type: vmess
+  server: 82.47.148.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 07 - zxmzy
-  type: vmess
-  server: 163.8.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 08 - zxmzy
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 09 - zxmzy
-  type: vmess
-  server: 82.47.148.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 10 - zxmzy
   type: vmess
   server: 82.47.148.15
   port: 11371
@@ -107,9 +71,38 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇯🇵 日本 (Japan) 08 - zxmzy
+  type: ss
+  server: 8.211.130.59
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 09 - zxmzy
+  type: vmess
+  server: 82.47.148.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 10 - zxmzy
+  type: vmess
+  server: 82.47.148.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 11 - zxmzy
   type: vmess
-  server: 82.47.148.33
+  server: 82.47.148.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -120,7 +113,7 @@ proxies:
   servername: ''
 - name: 🇯🇵 日本 (Japan) 12 - zxmzy
   type: vmess
-  server: 82.47.148.26
+  server: 163.8.44.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -130,20 +123,17 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇯🇵 日本 (Japan) 13 - zxmzy
-  type: ss
-  server: 8.216.14.14
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 82.47.148.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 14 - zxmzy
-  type: ss
-  server: 64.176.58.253
-  port: 8444
-  cipher: 2022-blake3-aes-128-gcm
-  password: VIJ+wuvgdM65pBsmgo4DzA==
-  udp: true
-- name: 🇯🇵 日本 (Japan) 15 - zxmzy
   type: vmess
   server: 82.47.148.8
   port: 1270
@@ -154,9 +144,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇯🇵 日本 (Japan) 15 - zxmzy
+  type: ss
+  server: 8.216.9.42
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: 🇯🇵 日本 (Japan) 16 - zxmzy
   type: vmess
-  server: 82.47.148.35
+  server: 82.47.148.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -167,8 +164,8 @@ proxies:
   servername: ''
 - name: 🇯🇵 日本 (Japan) 17 - zxmzy
   type: vmess
-  server: 82.47.148.35
-  port: 1270
+  server: 82.47.148.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -177,49 +174,63 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 18 - zxmzy
-  type: ss
-  server: 8.216.16.102
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 82.47.148.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇯🇵 日本 (Japan) 19 - zxmzy
-  type: vless
-  server: 140.245.91.236
-  port: 52923
-  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
-  udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 140.245.91.236
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 19 - zxmzy
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 20 - zxmzy
-  type: ss
-  server: 163.8.44.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 21 - zxmzy
-  type: ss
-  server: 8.216.18.167
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 22 - zxmzy
-  type: ss
-  server: 8.211.174.60
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 82.47.148.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 23 - zxmzy
   type: vmess
-  server: 82.47.148.24
+  server: 82.47.148.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -229,6 +240,20 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇯🇵 日本 (Japan) 24 - zxmzy
+  type: ss
+  server: 82.47.148.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 (Japan) 25 - zxmzy
+  type: ss
+  server: 8.216.9.151
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 26 - zxmzy
   type: vmess
   server: 163.8.44.17
   port: 1270
@@ -239,32 +264,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 25 - zxmzy
-  type: vmess
-  server: 82.47.148.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 26 - zxmzy
-  type: vless
-  server: 82.41.50.104
-  port: 20057
-  uuid: c597ad5d-e376-4681-9d5e-8210cdd0f59e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4
-  servername: aws.amazon.com
-  client-fingerprint: chrome
 - name: 🇯🇵 日本 (Japan) 27 - zxmzy
   type: vmess
-  server: 82.47.148.26
+  server: 82.47.148.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -274,15 +276,19 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 28 - zxmzy
-  type: ss
-  server: 47.74.18.249
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 163.8.44.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇯🇵 日本 (Japan) 29 - zxmzy
   type: vmess
-  server: 82.47.148.6
+  server: 82.47.148.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -301,10 +307,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇯🇵 日本 (Japan) 31 - zxmzy
   type: vmess
-  server: 82.47.148.35
+  server: 82.47.148.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -314,44 +320,33 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇯🇵 日本 (Japan) 32 - zxmzy
-  type: vless
-  server: 89.22.224.146
-  port: 43788
-  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-- name: 🇯🇵 日本 (Japan) 33 - zxmzy
   type: vmess
-  server: 168.138.43.75
-  port: 80
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: None
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 33 - zxmzy
+  type: ss
+  server: 8.211.174.60
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
 - name: 🇯🇵 日本 (Japan) 34 - zxmzy
   type: ss
-  server: 8.216.18.170
+  server: 8.216.15.46
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 35 - zxmzy
   type: vmess
-  server: 163.8.44.8
+  server: 163.8.44.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -359,261 +354,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇯🇵 日本 (Japan) 36 - zxmzy
-  type: vmess
-  server: 82.47.148.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 8.209.249.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇯🇵 日本 (Japan) 37 - zxmzy
-  type: vmess
-  server: 82.47.148.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 38 - zxmzy
-  type: vmess
-  server: 82.47.148.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 39 - zxmzy
-  type: vmess
-  server: 82.47.148.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 40 - zxmzy
-  type: vmess
-  server: 82.47.148.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 41 - zxmzy
-  type: ss
-  server: 163.8.44.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇯🇵 日本 (Japan) 42 - zxmzy
-  type: vless
-  server: 203.137.165.164
-  port: 57554
-  uuid: 9c7501fb-4e23-44d8-9a9e-973807ae4f35
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
-- name: 🇯🇵 日本 (Japan) 43 - zxmzy
-  type: ss
-  server: 8.216.6.223
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 44 - zxmzy
-  type: vless
-  server: 109.120.155.155
-  port: 444
-  uuid: 99ab6748-3d57-4562-9451-843c15960b9b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-- name: 🇯🇵 日本 (Japan) 45 - zxmzy
-  type: vless
-  server: 37.120.222.70
-  port: 8082
-  uuid: 59c3c1c7-62d0-4707-9d67-5ff9c008591c
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev
-- name: 🇯🇵 日本 (Japan) 46 - zxmzy
-  type: vmess
-  server: 82.47.148.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 47 - zxmzy
-  type: vmess
-  server: 82.47.148.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 48 - zxmzy
-  type: vmess
-  server: 82.47.148.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 49 - zxmzy
-  type: vless
-  server: 35.78.169.69
-  port: 443
-  uuid: 0e32ff3b-6d67-45da-8846-2331f05b2bb8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: magic-c1j.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: magic-c1j.pages.dev
-- name: 🇯🇵 日本 (Japan) 50 - zxmzy
-  type: ss
-  server: 8.216.15.30
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 51 - zxmzy
-  type: ss
-  server: 82.47.148.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇯🇵 日本 (Japan) 52 - zxmzy
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: ''
-- name: 🇯🇵 日本 (Japan) 53 - zxmzy
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 54 - zxmzy
-  type: vmess
-  server: 82.47.148.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 55 - zxmzy
-  type: vmess
-  server: 82.47.148.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 56 - zxmzy
-  type: vmess
-  server: 82.47.148.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 57 - zxmzy
-  type: vmess
-  server: 82.47.148.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 58 - zxmzy
-  type: vmess
-  server: 163.8.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 59 - zxmzy
   type: vmess
   server: 82.47.148.26
   port: 1270
@@ -624,7 +373,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 60 - zxmzy
+- name: 🇯🇵 日本 (Japan) 38 - zxmzy
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -639,83 +388,7 @@ proxies:
     path: e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 61 - zxmzy
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 62 - zxmzy
-  type: vmess
-  server: 82.47.148.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 63 - zxmzy
-  type: vmess
-  server: 82.47.148.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 64 - zxmzy
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 65 - zxmzy
-  type: ss
-  server: 47.74.17.125
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 66 - zxmzy
-  type: vless
-  server: 104.21.34.106
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 67 - zxmzy
-  type: vmess
-  server: 82.47.148.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 68 - zxmzy
+- name: 🇯🇵 日本 (Japan) 39 - zxmzy
   type: vmess
   server: 116.206.92.180
   port: 443
@@ -725,7 +398,18 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 69 - zxmzy
+- name: 🇯🇵 日本 (Japan) 40 - zxmzy
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 41 - zxmzy
   type: vmess
   server: 82.47.148.8
   port: 1270
@@ -736,6 +420,276 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 42 - zxmzy
+  type: vless
+  server: 140.245.91.236
+  port: 52923
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 140.245.91.236
+- name: 🇯🇵 日本 (Japan) 43 - zxmzy
+  type: ss
+  server: 47.74.18.249
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 44 - zxmzy
+  type: ss
+  server: 8.216.14.14
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 45 - zxmzy
+  type: ss
+  server: 8.216.9.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 46 - zxmzy
+  type: vmess
+  server: 82.47.148.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 47 - zxmzy
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 48 - zxmzy
+  type: ss
+  server: 82.47.148.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 (Japan) 49 - zxmzy
+  type: vmess
+  server: 82.47.148.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 50 - zxmzy
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 51 - zxmzy
+  type: ss
+  server: 47.74.9.21
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 52 - zxmzy
+  type: ss
+  server: 8.216.5.89
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 53 - zxmzy
+  type: ss
+  server: 149.88.103.207
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 (Japan) 54 - zxmzy
+  type: vmess
+  server: 82.47.148.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 55 - zxmzy
+  type: vmess
+  server: 82.47.148.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 56 - zxmzy
+  type: ss
+  server: 8.216.7.10
+  port: 6666
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 57 - zxmzy
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 58 - zxmzy
+  type: vmess
+  server: 82.47.148.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 59 - zxmzy
+  type: ss
+  server: 8.216.8.135
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 60 - zxmzy
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 61 - zxmzy
+  type: vmess
+  server: 82.47.148.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 62 - zxmzy
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 63 - zxmzy
+  type: vmess
+  server: 82.47.148.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 64 - zxmzy
+  type: ss
+  server: 82.47.148.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 日本 (Japan) 65 - zxmzy
+  type: vmess
+  server: 163.8.44.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 66 - zxmzy
+  type: ss
+  server: 8.209.245.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 67 - zxmzy
+  type: vmess
+  server: 82.47.148.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇯🇵 日本 (Japan) 68 - zxmzy
+  type: vmess
+  server: 82.47.148.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 日本 (Japan) 69 - zxmzy
+  type: ss
+  server: 163.8.44.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇯🇵 日本 (Japan) 70 - zxmzy
   type: vmess
   server: 82.47.148.26
@@ -749,49 +703,6 @@ proxies:
   servername: ''
 - name: 🇯🇵 日本 (Japan) 71 - zxmzy
   type: vmess
-  server: 82.47.148.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 72 - zxmzy
-  type: ss
-  server: 82.47.148.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇯🇵 日本 (Japan) 73 - zxmzy
-  type: vmess
-  server: 82.47.148.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 74 - zxmzy
-  type: vless
-  server: 104.21.70.21
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 75 - zxmzy
-  type: vmess
   server: 163.8.44.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -801,56 +712,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇯🇵 日本 (Japan) 76 - zxmzy
-  type: vmess
-  server: 82.47.148.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇯🇵 日本 (Japan) 77 - zxmzy
-  type: ss
-  server: 82.47.148.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇯🇵 日本 (Japan) 78 - zxmzy
-  type: vmess
-  server: 163.8.44.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇯🇵 日本 (Japan) 79 - zxmzy
-  type: ss
-  server: 8.211.128.146
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 80 - zxmzy
-  type: vless
-  server: 188.34.142.174
-  port: 444
-  uuid: da46ec1f-84ad-4470-866f-010b58357b19
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: 9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -927,15 +788,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 69 - zxmzy
   - 🇯🇵 日本 (Japan) 70 - zxmzy
   - 🇯🇵 日本 (Japan) 71 - zxmzy
-  - 🇯🇵 日本 (Japan) 72 - zxmzy
-  - 🇯🇵 日本 (Japan) 73 - zxmzy
-  - 🇯🇵 日本 (Japan) 74 - zxmzy
-  - 🇯🇵 日本 (Japan) 75 - zxmzy
-  - 🇯🇵 日本 (Japan) 76 - zxmzy
-  - 🇯🇵 日本 (Japan) 77 - zxmzy
-  - 🇯🇵 日本 (Japan) 78 - zxmzy
-  - 🇯🇵 日本 (Japan) 79 - zxmzy
-  - 🇯🇵 日本 (Japan) 80 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1012,14 +864,5 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 69 - zxmzy
   - 🇯🇵 日本 (Japan) 70 - zxmzy
   - 🇯🇵 日本 (Japan) 71 - zxmzy
-  - 🇯🇵 日本 (Japan) 72 - zxmzy
-  - 🇯🇵 日本 (Japan) 73 - zxmzy
-  - 🇯🇵 日本 (Japan) 74 - zxmzy
-  - 🇯🇵 日本 (Japan) 75 - zxmzy
-  - 🇯🇵 日本 (Japan) 76 - zxmzy
-  - 🇯🇵 日本 (Japan) 77 - zxmzy
-  - 🇯🇵 日本 (Japan) 78 - zxmzy
-  - 🇯🇵 日本 (Japan) 79 - zxmzy
-  - 🇯🇵 日本 (Japan) 80 - zxmzy
 rules:
 - MATCH,PROXIES

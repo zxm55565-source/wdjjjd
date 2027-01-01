@@ -18,7 +18,22 @@ proxies:
     path: /region-2
     headers:
       Host: 84-38-184-32.sslip.io
-- name: 🇱🇺 LU 02 (家宽) - zxmzy
+- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - zxmzy
+  type: vmess
+  server: 103.225.22.54
+  port: 56780
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: 🇱🇺 LU 03 (家宽) - zxmzy
   type: ss
   server: 92.223.88.176
   port: 19999
@@ -31,13 +46,15 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇫🇷 法国 (France) 01 (家宽) - zxmzy
-  - 🇱🇺 LU 02 (家宽) - zxmzy
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - zxmzy
+  - 🇱🇺 LU 03 (家宽) - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇫🇷 法国 (France) 01 (家宽) - zxmzy
-  - 🇱🇺 LU 02 (家宽) - zxmzy
+  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - zxmzy
+  - 🇱🇺 LU 03 (家宽) - zxmzy
 rules:
 - MATCH,PROXIES

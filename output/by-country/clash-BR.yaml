@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - zxmzy
   type: vmess
-  server: 151.244.213.17
+  server: 151.245.115.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.17
+  servername: None
 - name: 🇧🇷 BR 02 - zxmzy
   type: vmess
   server: 151.244.213.42
@@ -39,7 +39,7 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 04 - zxmzy
   type: vmess
-  server: 151.245.115.8
+  server: 151.244.213.53
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,7 +50,7 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 05 - zxmzy
   type: vmess
-  server: 151.244.213.53
+  server: 151.244.213.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 151.244.213.17
 - name: 🇧🇷 BR 06 - zxmzy
   type: vmess
   server: 151.244.213.8
