@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - zxmzy
   type: vmess
-  server: 188.114.97.3
+  server: 104.26.0.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -21,8 +21,36 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 02 - zxmzy
+  type: vless
+  server: 104.18.2.92
+  port: 443
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: abibas.nl.eu.org
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
+- name: 🌐 其他地区 (Other) 03 - zxmzy
+  type: vless
+  server: 188.114.96.3
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 04 - zxmzy
   type: vmess
-  server: 104.18.32.47
+  server: 172.64.80.1
   port: 8443
   uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
@@ -36,62 +64,142 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 03 - zxmzy
-  type: vless
-  server: 172.64.146.66
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ex3r.qzz.io
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
-- name: 🌐 其他地区 (Other) 04 - zxmzy
-  type: vless
-  server: 104.18.41.190
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ex3r.qzz.io
-  network: ws
-  ws-opts:
-    path: /sg-orcl
-    headers:
-      Host: ex3r.qzz.io
 - name: 🌐 其他地区 (Other) 05 - zxmzy
-  type: vless
-  server: 172.64.146.66
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  type: vmess
+  server: 104.25.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ex3r.qzz.io
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /sg-orcl
+    path: /lMnsZUN4/
     headers:
-      Host: ex3r.qzz.io
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 06 - zxmzy
-  type: vless
-  server: 172.64.146.66
-  port: 443
-  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  type: vmess
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ex3r.qzz.io
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /sg-orcl
+    path: /lMnsZUN4/
     headers:
-      Host: ex3r.qzz.io
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 07 - zxmzy
+  type: vless
+  server: 104.21.46.87
+  port: 443
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: lunex.zonexbest.xyz
+  network: ws
+  ws-opts:
+    path: /Lunex
+    headers:
+      Host: lunex.zonexbest.xyz
+- name: 🌐 其他地区 (Other) 08 - zxmzy
+  type: vmess
+  server: 104.18.37.116
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 09 - zxmzy
+  type: vmess
+  server: 104.25.157.90
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 10 - zxmzy
+  type: vless
+  server: 172.67.156.147
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 11 - zxmzy
+  type: vmess
+  server: 104.17.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 12 - zxmzy
+  type: vless
+  server: 104.21.70.21
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 13 - zxmzy
+  type: vless
+  server: 172.66.40.229
+  port: 2096
+  uuid: 4574ff5c-01b6-4eb2-a32a-aaaef69a3d62
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: freenettunneling.sahanwickraramasinghe.tech
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: freenettunneling.sahanwickraramasinghe.tech
 proxy-groups:
 - name: PROXIES
   type: select
@@ -103,6 +211,13 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - zxmzy
   - 🌐 其他地区 (Other) 05 - zxmzy
   - 🌐 其他地区 (Other) 06 - zxmzy
+  - 🌐 其他地区 (Other) 07 - zxmzy
+  - 🌐 其他地区 (Other) 08 - zxmzy
+  - 🌐 其他地区 (Other) 09 - zxmzy
+  - 🌐 其他地区 (Other) 10 - zxmzy
+  - 🌐 其他地区 (Other) 11 - zxmzy
+  - 🌐 其他地区 (Other) 12 - zxmzy
+  - 🌐 其他地区 (Other) 13 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -114,5 +229,12 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - zxmzy
   - 🌐 其他地区 (Other) 05 - zxmzy
   - 🌐 其他地区 (Other) 06 - zxmzy
+  - 🌐 其他地区 (Other) 07 - zxmzy
+  - 🌐 其他地区 (Other) 08 - zxmzy
+  - 🌐 其他地区 (Other) 09 - zxmzy
+  - 🌐 其他地区 (Other) 10 - zxmzy
+  - 🌐 其他地区 (Other) 11 - zxmzy
+  - 🌐 其他地区 (Other) 12 - zxmzy
+  - 🌐 其他地区 (Other) 13 - zxmzy
 rules:
 - MATCH,PROXIES

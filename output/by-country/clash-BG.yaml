@@ -24,7 +24,7 @@ proxies:
   udp: true
 - name: 🇧🇬 BG 03 - zxmzy
   type: vmess
-  server: 82.22.99.15
+  server: 82.22.99.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -35,7 +35,7 @@ proxies:
   servername: ''
 - name: 🇧🇬 BG 04 - zxmzy
   type: vmess
-  server: 82.22.99.6
+  server: 82.22.99.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
