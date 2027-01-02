@@ -5,61 +5,93 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - zxmzy
-  type: vless
-  server: 104.21.70.21
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  type: vmess
+  server: 188.114.97.3
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    path: /lMnsZUN4/
     headers:
-      Host: jp3.yohototo.top
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 02 - zxmzy
-  type: vless
-  server: 104.21.46.87
-  port: 443
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  type: vmess
+  server: 104.18.32.47
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lunex.zonexbest.xyz
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /Lunex
+    path: /lMnsZUN4/
     headers:
-      Host: lunex.zonexbest.xyz
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 03 - zxmzy
   type: vless
-  server: x9f2.guiming.net
-  port: 8443
-  uuid: cbf3b4be-b3a8-4f70-bd28-988e72f7d46d
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: x9f2.guiming.net
+  servername: ex3r.qzz.io
   network: ws
   ws-opts:
-    path: /d8f3k2m9
+    path: /sg-orcl
     headers:
-      Host: x9f2.guiming.net
+      Host: ex3r.qzz.io
 - name: 🌐 其他地区 (Other) 04 - zxmzy
   type: vless
-  server: 188.114.96.3
+  server: 104.18.41.190
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: ex3r.qzz.io
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /sg-orcl
     headers:
-      Host: jp3.yohototo.top
+      Host: ex3r.qzz.io
+- name: 🌐 其他地区 (Other) 05 - zxmzy
+  type: vless
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
+- name: 🌐 其他地区 (Other) 06 - zxmzy
+  type: vless
+  server: 172.64.146.66
+  port: 443
+  uuid: 16e80f38-e97e-4b14-ba89-77d87a3e637f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ex3r.qzz.io
+  network: ws
+  ws-opts:
+    path: /sg-orcl
+    headers:
+      Host: ex3r.qzz.io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +101,8 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - zxmzy
   - 🌐 其他地区 (Other) 03 - zxmzy
   - 🌐 其他地区 (Other) 04 - zxmzy
+  - 🌐 其他地区 (Other) 05 - zxmzy
+  - 🌐 其他地区 (Other) 06 - zxmzy
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -78,5 +112,7 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - zxmzy
   - 🌐 其他地区 (Other) 03 - zxmzy
   - 🌐 其他地区 (Other) 04 - zxmzy
+  - 🌐 其他地区 (Other) 05 - zxmzy
+  - 🌐 其他地区 (Other) 06 - zxmzy
 rules:
 - MATCH,PROXIES
